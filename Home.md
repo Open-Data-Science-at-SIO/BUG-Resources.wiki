@@ -19,6 +19,7 @@ Links to resources, by order of discussion
 *If you find any of the documents useful enough to share in a public setting (e.g. class or lecture) please do remember to give credit to the wonderful author who created it.*
 
 ###### December 2015 *upcoming*
+-    **JGI genome browser**
 -    **TransRate**: reference free quality assessment of de-novo transcriptome assemblies
 -    **BUSCO**: assessing genome assembly and annotation completeness with single-copy orthologs
 
