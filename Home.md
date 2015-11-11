@@ -8,9 +8,11 @@ If you have a topic that you are particularly interested in learning more about,
 
 We are always looking for suggestions of community members and visitors who can speak to the group on various useful topics
 
-*Meetings for 2015/16*: Every second Monday of the month, 12:30-1pm at Hubbs Hall 4500 (map) 
-Over the course of our discussions at meetings and online, we will be compiling resources.
-Here you will find a brief guide to the materials.
+###Meetings for 2015/16: 
+Every second Monday of the month, 12:30-1pm at Hubbs Hall 4500 [(map)](https://goo.gl/maps/KGpKibTR6S22)
+
+Over the course of our meetings, and discussions online, we will be compiling resources.
+Below you will find a brief guide to the materials.
 
 Links to resources, by order of discussion
 ---
