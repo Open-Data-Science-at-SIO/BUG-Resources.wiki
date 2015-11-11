@@ -16,6 +16,10 @@ Links to resources, by order of discussion
 ---
 *If you find any of the documents useful enough to share in a public setting (e.g. class or lecture) please do remember to give credit to the wonderful author who created it.*
 
+###### December 2015 *upcoming*
+-    **TransRate**: reference free quality assessment of de-novo transcriptome assemblies
+-    **BUSCO**: assessing genome assembly and annotation completeness with single-copy orthologs
+
 ###### November 2015 
 -    **Diamond**: Fast and sensitive protein alignment algorithm
 -    **ipython notebook**: digital notebooks for logging work, collaborating, and publishing for reproducibility, 
