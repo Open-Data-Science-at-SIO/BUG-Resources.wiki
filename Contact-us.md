@@ -1,1 +1,1 @@
-For the 2015/16 academic year, student organizers are Jessica Blanton jmblanton@ucsd.edu and Tiago Leal (
+For the 2015/16 academic year, student organizers are Jessica Blanton (jmblanton@ucsd.edu) and Tiago Leal (tferreir@ucsd.edu)
