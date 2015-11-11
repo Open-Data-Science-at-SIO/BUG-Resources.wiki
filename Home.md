@@ -1,0 +1,27 @@
+Welcome to home repository for the Scripps Institution of Oceanography Bioinformatics Users Group:
+# SIO-BUG
+
+Mission:
+An informal facilitation of information exchange and networking within the UCSD-SIO-NOAA bioinformatics community.  
+
+If you have a topic that you are particularly interested in learning more about, or think might lend itself to useful group discussion, let us know! Send an to email to Jessica Blanton (jmblanton@ucsd.edu) and Tiago Leal (tferreir@ucsd.edu). 
+
+We are always looking for suggestions of community members and visitors who can speak to the group on various useful topics
+
+*Meetings for 2015/16*: Every second Monday of the month, 12:30-1pm at Hubbs Hall 4500 (map) 
+Over the course of our discussions at meetings and online, we will be compiling resources.
+Here you will find a brief guide to the materials.
+
+Links to resources, by order of discussion
+---
+*If you find any of the documents useful enough to share in a public setting (e.g. class or lecture) please do remember to give credit to the wonderful author who created it.*
+
+###### November 2015 
+-    **Diamond**: Fast and sensitive protein alignment algorithm
+-    **ipython notebook**: digital notebooks for logging work, collaborating, and publishing for reproducibility, 
+     [e.g. the published future!?!](http://www.nature.com/news/interactive-notebooks-sharing-the-code-1.16261)
+
+###### October 2015
+-    **Sequencing resources at SIO**: the IGM core facility
+-    **Amazon Web Services**: Cloud computing - a brief high-level overview
+
