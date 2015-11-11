@@ -2,20 +2,26 @@ Welcome to home repository for the Scripps Institution of Oceanography Bioinform
 # SIO-BUG
 
 Mission:
+
 An informal facilitation of information exchange and networking within the UCSD-SIO-NOAA bioinformatics community.  
+___
+Similar and complementary to:
 
-If you have a topic that you are particularly interested in learning more about, or think might lend itself to useful group discussion, let us know! Send an to email to Jessica Blanton (jmblanton@ucsd.edu) and Tiago Leal (tferreir@ucsd.edu). 
+SDBUS  http://sdcsb.ucsd.edu/san-diego-bioinformatics-users-series-sdbus/
 
-We are always looking for suggestions of community members and visitors who can speak to the group on various useful topics
+___
 
-###Meetings for 2015/16: 
+*If you have a topic that you are particularly interested in learning more about, or think might lend itself to useful group discussion, let us know! We are always looking for suggestions of community members and visitors who can speak to the group on various useful topics.* Send an to email to Jessica Blanton (jmblanton@ucsd.edu) and Tiago Leal (tferreir@ucsd.edu). 
+
+
+___
+#### Meetings for 2015/16: 
 Every second Monday of the month, 12:30-1pm at Hubbs Hall 4500 [(map)](https://goo.gl/maps/KGpKibTR6S22)
 
 Over the course of our meetings, and discussions online, we will be compiling resources.
 Below you will find a brief guide to the materials.
-
-Links to resources, by order of discussion
----
+___
+#### Links to resources, by order of discussion
 *If you find any of the documents useful enough to share in a public setting (e.g. class or lecture) please do remember to give credit to the wonderful author who created it.*
 
 ###### December 2015 *upcoming*
