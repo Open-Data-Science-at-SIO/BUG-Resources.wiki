@@ -2,6 +2,6 @@
 
 [Cheatsheets](Cheatsheets)
 
-[how-to](how-to)
+[How-to](How-to)
 
 [Contact us](Contact us)
