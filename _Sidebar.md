@@ -8,13 +8,13 @@
 - [Using the Triton cluster](Using the Triton cluster)
    - XSEDE
 - [Computing resources](Computing resources)
+   - Amazon Web Services AWS
 
 [Contact us](Contact us)
-- SIO student organizers
-- SIO faculty organizers
+- SIO student and faculty organizers
 
 [UCSD community resources and networks](UCSD community resources and networks)
-- Bioinformatics-using labs
-- SDBUS
-- Systems bio
+- Bioinformatics-using laboratory groups
+- San Diego Bioinformatics users series (SDBUS)
+- San Diego Center for Sytems Biology (SDCSB)
 - RNA club
