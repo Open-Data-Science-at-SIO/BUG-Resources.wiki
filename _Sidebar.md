@@ -13,8 +13,8 @@
 - SIO student organizers
 - SIO faculty organizers
 
-[UCSD community resources and networks]
-Bioinformatics-using labs
-SDBUS
-Systems bio
-RNA club
+[UCSD community resources and networks](UCSD community resources and networks)
+- Bioinformatics-using labs
+- SDBUS
+- Systems bio
+- RNA club
