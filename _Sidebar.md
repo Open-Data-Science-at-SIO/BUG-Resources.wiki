@@ -18,4 +18,4 @@ _under construction = UC_
 - Bioinformatics-using laboratory groups
 - San Diego Bioinformatics users series (SDBUS)
 - San Diego Center for Sytems Biology (SDCSB)
-- RNA club
+- RNA club at Sanford Consortium
