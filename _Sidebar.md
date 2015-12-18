@@ -1,7 +1,9 @@
-[Home](Home)
+[News and Updates](News and Updates)
 
-[Cheatsheets](Cheatsheets)
+[Resources](Resources)
 
-[How-to](How-to)
+- [Tutorials](Tutorials)
+
+- [Cheatsheets](Cheatsheets)
 
 [Contact us](Contact us)
