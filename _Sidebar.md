@@ -1,13 +1,14 @@
 ## **[News and Updates](News and Updates)**
 
-### [**Resources**-under construction (UC)](Resources)
-- [Using Diamond for BLAST-like searches](Using Diamond for BLAST-like searches- UC)
-- [Intro to the shell](Intro to the shell)
-- [Getting started with python](Getting started with python)
-- [Getting started with R](Getting started with R)
-- [Using the Triton cluster](Using the Triton cluster)
+### [**Resources**](Resources)
+_under construction = UC
+- [Using Diamond for BLAST-like searches (UC)](Using Diamond for BLAST-like searches)
+- [Intro to the shell (UC)](Intro to the shell)
+- [Getting started with python (UC)](Getting started with python)
+- [Getting started with R (UC)](Getting started with R)
+- [Using the Triton cluster (UC)](Using the Triton cluster)
    - XSEDE
-- [Computing resources](Computing resources)
+- [Computing resources (UC)](Computing resources)
    - Amazon Web Services AWS
 
 ### [Contact us](Contact us)
