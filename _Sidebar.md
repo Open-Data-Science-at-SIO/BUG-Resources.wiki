@@ -1,7 +1,7 @@
 ## **[News and Updates](News and Updates)**
 
 ### [**Resources**](Resources)
-_under construction = UC
+_under construction = UC_
 - [Using Diamond for BLAST-like searches (UC)](Using Diamond for BLAST-like searches)
 - [Intro to the shell (UC)](Intro to the shell)
 - [Getting started with python (UC)](Getting started with python)
