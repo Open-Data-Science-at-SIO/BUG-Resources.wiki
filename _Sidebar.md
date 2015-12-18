@@ -1,7 +1,7 @@
 [News and Updates](News and Updates)
 
 [Resources](Resources - in progress)
-
+- [Using Diamond for BLAST-like searches](Using Diamond for BLAST-like searches)
 - [Intro to the shell](Intro to the shell)
 - [Getting started with python](Getting started with python)
 - [Getting started with R](Getting started with R)
