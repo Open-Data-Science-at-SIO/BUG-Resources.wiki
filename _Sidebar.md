@@ -11,6 +11,8 @@ _under construction = UC_
 - [Computing resources (UC)](Computing resources)
    - Amazon Web Services AWS
 
+### [The BUG project](The BUG project)
+
 ### [Contact us](Contact us)
 - SIO student and faculty organizers
 
