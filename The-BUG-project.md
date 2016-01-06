@@ -7,6 +7,5 @@ This can be in the way of making a cheatsheet or tutorial, or perhaps just helpi
 We meet biweekly for 2 hours.  Email us if you'd like to make sure you get updates on the meetup.
 
 ### Next meeting: 
-
-Thursday, Jan 7 2016, at 3:30pm in Tessa's office
+##Thursday, Jan 7 2016, at 3:30pm in Tessa's office
 
