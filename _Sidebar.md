@@ -6,9 +6,10 @@
 - Events calendar
 
 ### Resource Topics
+- [[Using Diamond for BLAST-like searches]]
+- [[Transcriptomic analysis]]
 
 *Coming soon*
-- [[Using Diamond for BLAST-like searches]]
 - [[Intro to the shell]]
 - [[Getting started with python]]
 - [[Getting started with R]]
