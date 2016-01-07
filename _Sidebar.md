@@ -15,7 +15,7 @@ _under construction = UC_
 ### [[The BUG project]]
 
 ### [[About us]]
-- Contact SIO student and faculty organizers
+- [[Contact SIO student and faculty organizers]]
 
 ### [[Bioinformatics-using laboratory groups]]
 
