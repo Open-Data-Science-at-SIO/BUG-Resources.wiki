@@ -1,5 +1,5 @@
 ### About Us
-- [[Contact SIO student and faculty organizers]]
+- [[Contact organizers]]
 - [[The BUG project]]
 
 ### News and Updates
