@@ -1,4 +1,3 @@
-Bioinformatics-using laboratory groups
 
 **Seminar series and conferences**
 -[San Diego Center for Sytems Biology (SDCSB)](http://sdcsb.ucsd.edu/)
