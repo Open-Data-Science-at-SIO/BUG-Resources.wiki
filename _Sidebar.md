@@ -19,5 +19,5 @@
    - Amazon Web Services AWS
 
 ### UCSD community resources and networks
-- [[Bioinformatics-using laboratory groups]]
+- Bioinformatics-using laboratory groups
 - [[Other: Programs, Centers, and Symposia]]
