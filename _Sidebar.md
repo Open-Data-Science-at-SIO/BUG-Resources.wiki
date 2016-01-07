@@ -17,6 +17,6 @@ _under construction = UC_
 ### About Us
 - [[Contact SIO student and faculty organizers]]
 
-### [[Bioinformatics-using laboratory groups]]
 
 ### [[UCSD community resources and networks]]
+-Bioinformatics-using laboratory groups
