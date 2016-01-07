@@ -2,7 +2,7 @@
 - [[Contact SIO student and faculty organizers]]
 - [[The BUG project]]
 
-## News and Updates
+### News and Updates
 - Events calendar
 
 ### Resource Topics
