@@ -12,12 +12,10 @@ _under construction = UC_
 - [Computing resources (UC)](Computing resources)
    - Amazon Web Services AWS
 
-### [[The BUG project]]
-
 ### About Us
 - [[Contact SIO student and faculty organizers]]
+- [[The BUG project]]
 
-
-### [[UCSD community resources and networks]]
+### [UCSD community resources and networks]
 - [[Bioinformatics-using laboratory groups]]
 - [[Other: Programs, Centers, and Symposia]]
