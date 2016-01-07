@@ -1,4 +1,5 @@
-## **[News and Updates](News and Updates)**
+## **[[News and Updates]]**
+- Events calendar
 
 ### [**Resources**](Resources)
 _under construction = UC_
@@ -11,11 +12,11 @@ _under construction = UC_
 - [Computing resources (UC)](Computing resources)
    - Amazon Web Services AWS
 
-### [The BUG project](The BUG project)
+### [[The BUG project]]
 
-### [Contact us](Contact us)
+### [[Contact us]]
 - SIO student and faculty organizers
 
-### Bioinformatics-using laboratory groups
+### [[Bioinformatics-using laboratory groups]]
 
-### [UCSD community resources and networks](UCSD community resources and networks)
+### [[UCSD community resources and networks]]
