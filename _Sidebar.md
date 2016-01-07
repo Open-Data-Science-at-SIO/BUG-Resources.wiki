@@ -10,12 +10,12 @@
 - [[Transcriptomic analysis]]
 
 *Coming soon*
-- [[Intro to the shell]]
-- [[Getting started with python]]
-- [[Getting started with R]]
-- [[Using the Triton cluster]]
-   - XSEDE
-- [[Computing resources]]
+- Intro to the shell
+- Getting started with python
+- Getting started with R
+- Using the Triton cluster
+  - XSEDE
+- Computing resources
    - Amazon Web Services AWS
 
 ### UCSD community resources and networks
