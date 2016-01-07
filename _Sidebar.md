@@ -1,7 +1,11 @@
-## **[[News and Updates]]**
+### About Us
+- [[Contact SIO student and faculty organizers]]
+- [[The BUG project]]
+
+## News and Updates
 - Events calendar
 
-### [**Resources**](Resources)
+### Resource Topics
 _under construction = UC_
 - [Using Diamond for BLAST-like searches (UC)](Using Diamond for BLAST-like searches)
 - [Intro to the shell (UC)](Intro to the shell)
@@ -12,10 +16,6 @@ _under construction = UC_
 - [Computing resources (UC)](Computing resources)
    - Amazon Web Services AWS
 
-### About Us
-- [[Contact SIO student and faculty organizers]]
-- [[The BUG project]]
-
-### [UCSD community resources and networks]
+### UCSD community resources and networks
 - [[Bioinformatics-using laboratory groups]]
 - [[Other: Programs, Centers, and Symposia]]
