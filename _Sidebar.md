@@ -8,9 +8,9 @@
 ### Resource Topics
 - [[Using Diamond for BLAST-like searches]]
 - [[Transcriptomic analysis]]
+- [[Intro to the shell]]
 
 *Coming soon*
-- Intro to the shell
 - Getting started with python
 - Getting started with R
 - Using the Triton cluster
