@@ -15,9 +15,6 @@ _under construction = UC_
 
 ### [Contact us](Contact us)
 - SIO student and faculty organizers
+- Bioinformatics-using laboratory groups
 
 ### [UCSD community resources and networks](UCSD community resources and networks)
-- Bioinformatics-using laboratory groups
-- San Diego Bioinformatics users series (SDBUS)
-- San Diego Center for Sytems Biology (SDCSB)
-- RNA club at Sanford Consortium
