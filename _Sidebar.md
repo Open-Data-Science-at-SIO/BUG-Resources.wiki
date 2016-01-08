@@ -6,7 +6,6 @@
 - [[meetings schedule]]
 - [[Workshops]]
 
-
 ### Resource Topics
 - [[Using Diamond for BLAST-like searches]]
 - [[Transcriptomic analysis]]
@@ -14,7 +13,7 @@
 
 *Coming soon*
 - Markup Languages (e.g. in R, Markdown)
-- Getting started with python
+- Getting started with python]]
 - Getting started with R
 - Using the Triton cluster
   - XSEDE
