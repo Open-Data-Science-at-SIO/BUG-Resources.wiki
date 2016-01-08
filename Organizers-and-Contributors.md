@@ -1,10 +1,12 @@
-**Questions and Comments? Contact our organizers.**
+#### Contact the organizers
+Questions and Comments? For the 2015/16 academic year, student organizers are **Jessica Blanton** (jmblanton@ucsd.edu), **Tiago Leal** (tferreir@ucsd.edu) and **Tessa Pierce** (Tessa@ucsd.edu).
 
-For the 2015/16 academic year, student organizers are Jessica Blanton (jmblanton@ucsd.edu) and Tiago Leal (tferreir@ucsd.edu) and Tessa Pierce (Tessa@ucsd.edu).
+Faculty organizers are **Eric Allen** (eallen@ucsd.edu) and **Lena Gerwick** (lgerwick@ucsd.edu).
+***
 
-Faculty organizers are Eric Allen (eallen@ucsd.edu) and Lena Gerwick (lgerwick@ucsd.edu).
 
-**Many thanks to the SIO-BUG members who have contributed feedback and resources to this effort!**
+#### GitHub Contributors
+Many thanks to the folk who have created content. Check out [[The BUG Project]] for info on joining in. We'd love to put your name here!
 
-Jessica Blanton
-Tessa Pierce
+- Jessica Blanton
+- Tessa Pierce
