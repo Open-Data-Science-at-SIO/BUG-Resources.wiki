@@ -2,7 +2,7 @@
 - [[Organizers and Contributors]]
 - [[The BUG project]]
 
-### News and Updates
+### Events
 - [[meetings schedule]]
 - [[Workshops]]
 
