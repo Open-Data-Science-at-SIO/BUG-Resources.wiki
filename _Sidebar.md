@@ -9,7 +9,7 @@
 ### Resource Topics
 - [[Using Diamond for BLAST-like searches]]
 - [[Transcriptomic analysis]]
-- (Coding Basics)[Intro to the shell]
+- [Coding Basics](Intro to the shell)
 
 *Coming soon*
 - Markup Languages (e.g. in R, Markdown)
