@@ -7,6 +7,9 @@ This can be in the way of making a cheatsheet or tutorial, or perhaps just helpi
 
 We meet biweekly for ~2 hours, drop in whenever for as long as you want!  Email us if you'd like to make sure you get updates on the meetup.
 
-### Next meeting: 
-##Thursday, Jan 7 2016, at 3:30pm in Tessa's office
+#### Next meeting: 
+#####Thursday, Jan 7 2016, at 3:30pm in Tessa's office
 
+#### Guidelines for making contributing documents
+Tutorials: Use Diamond tutorial as model for the style and how to credit contributors (you!) 
+If you aren't finished put *In Progress* at the top (see getting started with python)
