@@ -4,6 +4,9 @@ Welcome to home repository for the Scripps Institution of Oceanography Bioinform
 Mission:
 
 An informal facilitation of information exchange and networking within the UCSD-SIO-NOAA bioinformatics community.  
+Our meeting theme is R&R: Research and Resources.
+We strive to have some of each every time!
+
 ___
 Similar and complementary to:
 
@@ -15,19 +18,28 @@ ___
 
 
 ___
-#### Meetings for 2015/16: 
+#### BUG Meetings for 2015/16: 
 Every second Monday of the month, 12:30-1pm at Hubbs Hall 4500 [(map)](https://goo.gl/maps/KGpKibTR6S22)
 
 Over the course of our meetings, and discussions online, we will be compiling resources.
 Below you will find a brief guide to the materials.
 ___
-#### Links to resources, by order of discussion
-*If you find any of the documents useful enough to share in a public setting (e.g. class or lecture) please do remember to give credit to the wonderful author who created it.*
 
-###### December 2015 *upcoming*
+### upcoming
+***
+######  Spring 2016 
 -    **JGI genome browser**
 -    **TransRate**: reference free quality assessment of de-novo transcriptome assemblies
 -    **BUSCO**: assessing genome assembly and annotation completeness with single-copy orthologs
+
+###### March 2016
+
+###### February 2016
+###### January 2016 
+
+### past
+***
+###### December 2015 (no meeting)
 
 ###### November 2015 
 -    **Diamond**: Fast and sensitive protein alignment algorithm
