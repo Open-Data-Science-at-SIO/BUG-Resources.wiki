@@ -1,4 +1,6 @@
-1/6/15 starting agenda
+**1/6/15 starting agenda**
+
+*Jess and Tessa got mad productive!*
 
 1. Review github progress
     - structure
@@ -19,7 +21,17 @@
    - Confirm schedule - R&R concept, GitHub group intro, Tristan's talk
 
 1. Consider speakers for Feb and March BUGs meetings (spring quarter)
-    - Terry Gaasterland
-    - Tessa Pierce
-    - ?
-    - ?
+    - Terry Gaasterland (resource)
+    - Tessa Pierce (resource + research demo)
+    - UCSD Library Data (resource)
+    - ? (need research)
+
+1. Set actions to be completed before next meet
+    - Set Feb March speakers (Jess)
+    - Tutorials/cheatsheets to be completed (Tessa)
+    - Get Computing class resources from various instructors (Jess)
+    - Finalize Github structure and initial content (Jess)
+1. Items for next meet
+    - Start planning spring Genomics workshop invite ($$,date,topic poll)
+    - Discuss UCSD Library resource workshop
+    - Review Resource Topic wishlist to add important items
