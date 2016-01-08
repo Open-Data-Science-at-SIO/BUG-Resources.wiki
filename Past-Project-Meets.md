@@ -9,6 +9,7 @@
         - Decide on first resource topics and assign composition
             - The shell (computing basics)
             - Diamond
+            - Transcriptomics
 
 1. Discuss plan for group contributions The BUG Project
     - construct open invite to meets
@@ -31,6 +32,7 @@
     - Tutorials/cheatsheets to be completed (Tessa)
     - Get Computing class resources from various instructors (Jess)
     - Finalize Github structure and initial content (Jess)
+
 1. Items for next meet
     - Start planning spring Genomics workshop invite ($$,date,topic poll)
     - Discuss UCSD Library resource workshop
