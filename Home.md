@@ -8,5 +8,3 @@ ___
 Similar and complementary to:
 
 SDBUS  http://sdcsb.ucsd.edu/san-diego-bioinformatics-users-series-sdbus/
-
-Exlore the content listing to the right
