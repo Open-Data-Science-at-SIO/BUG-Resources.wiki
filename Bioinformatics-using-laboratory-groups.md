@@ -1,6 +1,8 @@
 _Structure:_
 _## Department_
 
+_link to website_
+
 _Lab name_
 
 _- research keywords_
