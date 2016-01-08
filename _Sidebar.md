@@ -4,7 +4,7 @@
 
 ### News and Updates
 - [[meetings schedule]]
-- [[Data workshops]]
+- [[Onsite Data workshops]]
 
 ### Resource Topics
 - [[Using Diamond for BLAST-like searches]]
