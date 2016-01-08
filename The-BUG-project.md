@@ -11,6 +11,11 @@ We meet biweekly for ~2 hours, drop in whenever for as long as you want!  Email 
 #### Next meet: 
 #####Thursday, Jan 21 2016, at 3:30pm, come to the 2nd floor atrium of Hubbs Hall (www.InsertMaplink.com)
 Agenda:
+1. Open Question Invite
+2. Planning and writing
+    - Start planning spring Genomics workshop invite ($$,date,topic poll)
+    - Discuss UCSD Library resource workshop
+    - Review Resource Topic wishlist to add important items
 
 [[Past Project Meets]]
 
