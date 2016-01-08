@@ -9,16 +9,18 @@
 ### Resource Topics
 - [[Using Diamond for BLAST-like searches]]
 - [[Transcriptomic analysis]]
-- [[Intro to the shell]]
+- (Coding Basics)[Intro to the shell]
 
 *Coming soon*
 - Markup Languages (e.g. in R, Markdown)
-- Getting started with python]]
+- Jupyter notebooks
+- Getting started with python
 - Getting started with R
 - Using the Triton cluster
   - XSEDE
 - Computing resources
    - Amazon Web Services AWS
+- Version control with git
 
 ### UCSD community resources and networks
 - Bioinformatics-using laboratory groups
