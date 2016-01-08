@@ -8,7 +8,10 @@ This can be in the way of making a cheatsheet or tutorial, or perhaps just helpi
 
 We meet biweekly for ~2 hours, drop in whenever for as long as you want!  Email us if you'd like to make sure you get updates on the meetup.
 
-#### Next meeting: 
+#### Next meet: 
 #####Thursday, Jan 21 2016, at 3:30pm, come to the 2nd floor atrium of Hubbs Hall (www.InsertMaplink.com)
+Agenda:
+
+[[Past Project Meets]]
 
 [[How to contribute documents]] 
