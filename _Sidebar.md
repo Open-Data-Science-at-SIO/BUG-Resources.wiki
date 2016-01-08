@@ -1,5 +1,5 @@
 ### About Us
-- [[Contact the organizers]]
+- [[Organizers and Contributors]]
 - [[The BUG project]]
 
 ### News and Updates
