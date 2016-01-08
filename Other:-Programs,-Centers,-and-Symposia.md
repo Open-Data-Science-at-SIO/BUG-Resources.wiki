@@ -13,4 +13,4 @@
 
 RNA club at Sanford Consortium
 
-Software carpentery workshops at libary
+Software carpentery workshops at UCSD library
