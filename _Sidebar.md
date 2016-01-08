@@ -3,7 +3,7 @@
 - [[The BUG project]]
 
 ### Events
-- [[meetings schedule]]
+- [[Meeting Schedule and Speakers]]
 - [[Workshops]]
 
 ### Resource Topics
