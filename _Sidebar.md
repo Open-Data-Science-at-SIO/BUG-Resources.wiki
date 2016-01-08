@@ -3,8 +3,8 @@
 - [[The BUG project]]
 
 ### News and Updates
-- [meetings schedule]
-- [Data workshops]
+- [[meetings schedule]]
+- [[Data workshops]]
 
 ### Resource Topics
 - [[Using Diamond for BLAST-like searches]]
