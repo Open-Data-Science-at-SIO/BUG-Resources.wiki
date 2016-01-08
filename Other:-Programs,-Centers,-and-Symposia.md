@@ -10,4 +10,7 @@
 - Bioinformatics and Systems Biology Program http://bioinformatics.ucsd.edu/
 
 **Workgroups**
+
 RNA club at Sanford Consortium
+
+Software carpentery workshops at libary
