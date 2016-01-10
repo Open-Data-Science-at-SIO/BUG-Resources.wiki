@@ -1,4 +1,4 @@
-November 2015 Meeting: Using Diamond for BLAST like searches
+November 2015 Meeting: Diamond for BLAST like searches
 --------------------------
 
 At the November SIO-BUG meeting, Sheila Podell presented a piece of software, Diamond, that performs BLAST-like searches on protein databases (i.e. blastx, blastp, no blastn). 
