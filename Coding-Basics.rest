@@ -24,7 +24,7 @@ There's a python course now taught annually at SIO. Course resources will be lin
 The `Jupyter notebook <http://jupyter.org>`__ provides an interactive interface for working with python, and doubles as a lab notebook to save your progress. 
 
 **Python 2 or Python 3?** 
-If you're new, I'd recommend learning python3. While there are still a number of servers that haven't switched over yet, the advantages are significant enough that most things will use python3 in the future. There are a few syntax incompatibilities, but they're not too difficult to learn once you're familiar with python.
+If you're new, I'd recommend learning python3. While there are still a number of servers that haven't switched over yet, the advantages are significant enough that most new software is being written in python3. There are a few syntax incompatibilities, but they're not too difficult to learn once you're familiar with python.
 
 Coursera, udacity, etc teach python courses. See this `post <http://www.gettinggeneticsdone.com/2012/09/learn-r-and-python-and-have-fun-doing-it.html>`__ for some suggestions.
 
