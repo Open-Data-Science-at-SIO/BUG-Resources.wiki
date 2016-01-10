@@ -21,6 +21,9 @@ Learning Python
 ------------------------------
 There's a python course now taught annually at SIO. Course resources will be linked soon.
 
+**Python 2 or Python 3?** 
+If you're new, I'd recommend learning python3. While there are still a number of servers that haven't switched over yet, the advantages are significant enough that most things will use python3 in the future. There are a few syntax incompatibilities, but they're not too difficult to learn once you're familiar with python.
+
 Coursera, udacity, etc teach python courses. See this `post <http://www.gettinggeneticsdone.com/2012/09/learn-r-and-python-and-have-fun-doing-it.html>`__ for some suggestions.
 
 Online resources for people *without* previous coding experience:
@@ -43,6 +46,5 @@ Check out the R users group meetings! (add link)
 Learning Perl
 ----------------------
 - Can a perl user please recommend some good intro resources?
-
 
 
