@@ -23,14 +23,12 @@ There's a python course now taught annually at SIO. Course resources will be lin
 
 Coursera, udacity, etc teach python courses. See this `post <http://www.gettinggeneticsdone.com/2012/09/learn-r-and-python-and-have-fun-doing-it.html>`__ for some suggestions.
 
-**Free online books:**
-
-For people *without* previous coding experience:
+Online resources for people *without* previous coding experience:
 
 - `Learn Python the Hard Way <http://learnpythonthehardway.org/book>`__
 - `Learn Python <http://www.learnpython.org>`__ Interactive Tutorial
 
-For people *with* previous coding experience:
+..and for people *with* previous coding experience:
 
 - `Dive into Python <http://www.diveintopython3.net>`__
 
