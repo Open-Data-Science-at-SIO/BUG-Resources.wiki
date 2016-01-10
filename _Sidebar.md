@@ -7,9 +7,9 @@
 - [[Workshops]]
 
 ### Resource Topics
-- [[Using Diamond for BLAST-like searches]]
 - [[Transcriptomic analysis]]
 - [Coding Basics](Intro to the shell)
+- [[Using Diamond for BLAST-like searches]]
 
 *Coming soon*
 - Markup Languages (e.g. in R, Markdown)
@@ -21,6 +21,7 @@
 - Computing resources
    - Amazon Web Services AWS
 - Version control with git
+- Genomic Analyses
 
 ### UCSD community resources and networks
 - Bioinformatics-using laboratory groups
