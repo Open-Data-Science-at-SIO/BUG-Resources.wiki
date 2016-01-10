@@ -1,0 +1,51 @@
+*in progress. tools here are primarily relevant to species/data without good reference genomes* 
+
+So you have Illumina RNA-Seq data. What next?
+
+
+TL;DR:
+---------
+Tessa (@bluegenes) wrote an automated pipeline to do any/all of these steps in an automated fashion, with only a single command from you (ok, two commands, if you count installation). Check out the info for MakeMyTranscriptome (MMT) `here <https://github.com/bluegenes/makeMyTranscriptome/wiki>`__. MMT will be presented at the February SIO-BUG meeting.
+
+Read Cleaning and Trimming
+--------------------------
+
+You'll want to remove adapters and trim off/remove any low quality bases or sequences. I primarily use `trimmomatic <http://www.usadellab.org/cms/?page=trimmomatic>`__ (tutorial coming soon) and `prinseq <http://prinseq.sourceforge.net/manual.html>`__ (tutorial coming soon).
+
+*De Novo* Transcriptomes
+-----------------------------
+
+Assembly:
+
+The most commonly used *de novo* assembler right now is `Trinity <https://github.com/trinityrnaseq/trinityrnaseq/wiki>`__. Check out the tutorial for using Trinity here (coming soon).
+
+Quality Assessment:
+
+After assembling a *de novo* transcriptome, you'll need to assess quality. I highly recommend using the annotation-based tool BUSCO (tutorial `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/busco.rst>`__) and the length-based/mapping-based tool Transrate (tutorial `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/transrate.rst>`__).
+
+Annotation:
+
+   Mapping to known databases:
+
+   A good place to start is to map to the manually curated SWISS-PROT database. Here's a `tutorial <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/diamond_blast.rst>`__ for using `diamond <https://github.com/bbuchfink/diamond>`__, a fast alternative to blast+, to map to SWISS-PROT.
+
+   Predicting open reading frames (ORFs). A tool I like is `TransDecoder <https://transdecoder.github.io>`__ (tutorial coming soon).
+
+
+Mapping to a Transcriptome Assembly
+--------------------------------
+
+After cleaning your reads, you want to map back to your (either reference or newly minted *de novo*) transcriptome. There are A LOT of different ways to do this, but recently, a number of very fast "quasi-alignment" programs have come into existence. These programs produce similar results to full alignment in a fraction of the time. I recommend using salmon (tutorial `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/salmon.rst>`__).
+
+
+Differential Expression Analysis
+----------------------------
+
+Often, the goal of RNA-Seq analyses is to understand differential expression between treatments. The most common tools for *de novo* transcriptomes are currently `edgeR <https://bioconductor.org/packages/release/bioc/html/edgeR.html>`__ and `deSeq2 <https://bioconductor.org/packages/release/bioc/html/DESeq2.html>`__. Tutorials will be posted for these soon.
+
+
+
+SNP Analysis
+-----------
+
+*info coming at some point*
