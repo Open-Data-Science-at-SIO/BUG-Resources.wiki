@@ -1,0 +1,50 @@
+*in progress, more resources coming soon*
+
+Need to get started with coding? First, check our main events page to see if there are any upcoming workshops at SIO or UCSD. If not, online and on-campus resources are linked below.
+
+
+Learning the Shell (Unix/Linux) 
+--------------------------------
+**Beginner:**
+First, learn some shell basics so you can navigate files on Linux (most external servers) and Unix (macs) computers from the command line. Check out this `online interactive tutorial <http://rik.smith-unna.com/command_line_bootcamp/?id=1jyyfaqsjdw>`__.
+
+**Intermediate:**
+If you start using a lot of command-line programs, you may want to learn a bit more for automation and file manipulation.
+Tools for searching & manipulating files: grep, awk, sed. Here's a `blog post <http://www.omixon.com/bioinformatics-for-beginners-bash>`__ that provides links to some tutorials for these tools.
+
+Learning other languages: R, Python, Perl.
+-----------------------------------------
+
+R remains the most commonly used language for statistics and visualization, so learning some R will be helpful for most students. Python and Perl are the most commonly used scripting languages for bioinformatics. As a (biased) python user, I recommend learning python, both because it's much easier to learn (more human readable) and because it has been gaining traction in the bioinformatics community (more bioinformatics tools are being written in python). 
+
+Learning Python
+------------------------------
+There's a python course now taught annually at SIO. Course resources will be linked soon.
+
+Coursera, udacity, etc teach python courses. See this `post <http://www.gettinggeneticsdone.com/2012/09/learn-r-and-python-and-have-fun-doing-it.html>`__ for some suggestions.
+
+**Free online books:**
+
+For people *without* previous coding experience:
+
+- `Learn Python the Hard Way <http://learnpythonthehardway.org/book>`__
+- `Learn Python <http://www.learnpython.org>`__ Interactive Tutorial
+
+For people *with* previous coding experience:
+
+- `Dive into Python <http://www.diveintopython3.net>`__
+
+
+Learning R
+---------------------
+R is especially important for stats, visualization, or differential expression work.
+
+Check out the R users group meetings! (add link)
+
+
+Learning Perl
+----------------------
+- Can a perl user please recommend some good intro resources?
+
+
+
