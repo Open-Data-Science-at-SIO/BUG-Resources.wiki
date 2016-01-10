@@ -15,27 +15,29 @@ You'll want to remove adapters and trim off/remove any low quality bases or sequ
 *De Novo* Transcriptomes
 -----------------------------
 
-Assembly:
+**Assembly:**
 
 The most commonly used *de novo* assembler right now is `Trinity <https://github.com/trinityrnaseq/trinityrnaseq/wiki>`__. Check out the tutorial for using Trinity here (coming soon).
 
-Quality Assessment:
+**Quality Assessment:**
 
 After assembling a *de novo* transcriptome, you'll need to assess quality. I highly recommend using the annotation-based tool BUSCO (tutorial `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/busco.rst>`__) and the length-based/mapping-based tool Transrate (tutorial `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/transrate.rst>`__).
 
-Annotation:
+**Annotation:**
 
-   Mapping to known databases:
+Annotate by homology:
 
-   A good place to start is to map to the manually curated SWISS-PROT database. Here's a `tutorial <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/diamond_blast.rst>`__ for using `diamond <https://github.com/bbuchfink/diamond>`__, a fast alternative to blast+, to map to SWISS-PROT.
+A good place to start is to blast your transcriptome to the manually curated SWISS-PROT database. Here's a `tutorial <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/diamond_blast.rst>`__ for using `diamond <https://github.com/bbuchfink/diamond>`__, a fast alternative to blast+, to blast to SWISS-PROT. 
 
-   Predicting open reading frames (ORFs). A tool I like is `TransDecoder <https://transdecoder.github.io>`__ (tutorial coming soon).
+Predicting open reading frames (ORFs):
+
+A tool I like is `TransDecoder <https://transdecoder.github.io>`__ (tutorial coming soon).
 
 
 Mapping to a Transcriptome Assembly
 --------------------------------
 
-After cleaning your reads, you want to map back to your (either reference or newly minted *de novo*) transcriptome. There are A LOT of different ways to do this, but recently, a number of very fast "quasi-alignment" programs have come into existence. These programs produce similar results to full alignment in a fraction of the time. I recommend using salmon (tutorial `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/salmon.rst>`__).
+After cleaning your reads, you want to map back to your (either reference or *de novo*) transcriptome. There are A LOT of different ways to do this, but recently, a number of very fast "quasi-alignment" programs have come into existence that produce similar results to full alignment in a fraction of the time. I recommend using salmon (tutorial `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/salmon.rst>`__).
 
 
 Differential Expression Analysis
