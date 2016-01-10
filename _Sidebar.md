@@ -8,7 +8,7 @@
 
 ### Resource Topics
 - [[Transcriptomic analysis]]
-- [Coding Basics](Intro to the shell)
+- [[Coding Basics]]
 - [[Using Diamond for BLAST-like searches]]
 
 *Coming soon*
