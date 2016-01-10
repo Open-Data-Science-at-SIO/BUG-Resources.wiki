@@ -27,7 +27,7 @@ After assembling a *de novo* transcriptome, you'll need to assess quality. I hig
 
 Annotate by homology:
 
-A good place to start is to blast your transcriptome to the manually curated SWISS-PROT database. Here's a `tutorial <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/diamond_blast.rst>`__ for using `diamond <https://github.com/bbuchfink/diamond>`__, a fast alternative to blast+, to blast to SWISS-PROT. 
+A good place to start is to blast your transcriptome to the manually curated `SWISS-PROT <http://web.expasy.org/docs/swiss-prot_guideline.html>`__ database. Here's a `tutorial <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/diamond_blast.rst>`__ for using `diamond <https://github.com/bbuchfink/diamond>`__, a fast alternative to blast+, to blast to SWISS-PROT. 
 
 Predicting open reading frames (ORFs):
 
