@@ -23,13 +23,11 @@ The most commonly used *de novo* assembler right now is `Trinity <https://github
 
 After assembling a *de novo* transcriptome, you'll need to assess quality. I highly recommend using the annotation-based tool BUSCO (tutorial `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/busco.rst>`__) and the length-based/mapping-based tool Transrate (tutorial `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/transrate.rst>`__).
 
-**Annotation:**
-
-Annotate by homology:
+**Annotation by homology:**
 
 A good place to start is to BLAST your transcriptome to the manually curated `SWISS-PROT <http://web.expasy.org/docs/swiss-prot_guideline.html>`__ database. Here's a `tutorial <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/diamond_blast.rst>`__ for using `diamond <https://github.com/bbuchfink/diamond>`__, a fast alternative to blast+, to blast to SWISS-PROT. 
 
-Predicting open reading frames (ORFs):
+**Predicting open reading frames (ORFs):**
 
 A tool I like is `TransDecoder <https://transdecoder.github.io>`__.
 
