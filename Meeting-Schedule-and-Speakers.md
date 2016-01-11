@@ -33,7 +33,8 @@ ___
 -    **Amazon Web Services**: Cloud computing - a brief high-level overview
 
 ###### November 2015 
--    **Diamond**: Fast and sensitive protein alignment algorithm
+-    **Diamond**: Fast and sensitive protein alignment algorithm - Sheila Podell
+
 -    **ipython notebook**: digital notebooks for logging work, collaborating, and publishing for reproducibility, 
      [e.g. the published future!?!](http://www.nature.com/news/interactive-notebooks-sharing-the-code-1.16261)
 
