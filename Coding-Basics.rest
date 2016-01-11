@@ -17,7 +17,7 @@ Learning other languages: R, Python, Perl.
 
 R remains the most commonly used language for statistics and visualization, so learning some R will be helpful for most students. Python and Perl are the most commonly used scripting languages for bioinformatics. As a (biased) python user, I recommend learning python, both because it's much easier to learn (more human readable) and because it has been gaining traction in the bioinformatics community (more bioinformatics tools are being written in python). 
 
-Learning Python
+Python
 ------------------------------
 There's a python course now taught annually at SIO. Course resources will be linked soon.
 
@@ -38,14 +38,14 @@ Online resources for people *without* previous coding experience:
 - `Dive into Python <http://www.diveintopython3.net>`__
 
 
-Learning R
+R
 ---------------------
 R is especially important for stats, visualization, or differential expression work.
 
-Check out the R users group meetings! (add link)
+Check out the R users group meetings! `listserv link <https://siomail.ucsd.edu/mailman/listinfo/r-users>`__
 
 
-Learning Perl
+Perl
 ----------------------
 - Can a perl user please recommend some good intro resources?
 
