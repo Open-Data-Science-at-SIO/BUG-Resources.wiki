@@ -12,7 +12,7 @@ We meet biweekly for ~2 hours, drop in whenever for as long as you want!  Email 
 ___
 
 #### Next meet: 
-#####Thursday, Jan 21 2016, at 3:30pm, come to the 2nd floor atrium of [Hubbs Hall](https://www.google.com/maps/place/32%C2%B052'02.9%22N+117%C2%B015'12.6%22W/@32.8674661,-117.2540575,19z/data=!3m1!4b1!4m2!3m1!1s0x0:0x0)
+##### Thursday, Jan 21 2016, at 3:30pm, come to the 2nd floor atrium of Hubbs Hall [(map)](https://goo.gl/maps/8nSkaprQB182)
 What we'll be doing:
 
 1. **Open! Question! Invite!**  Working on a project, starting an analysis? All questions are welcome.  Someone in the room *just might be able to help you out.* 
