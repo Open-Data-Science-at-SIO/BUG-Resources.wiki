@@ -1,6 +1,9 @@
 Welcome to home repository for the Scripps Institution of Oceanography Bioinformatics Users Group
 # SIO-BUG
 
+
+
+
 Mission:
 
 An informal facilitation of information exchange and networking within the UCSD-SIO-NOAA bioinformatics community.  
