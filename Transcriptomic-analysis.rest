@@ -5,7 +5,7 @@ So you have Illumina RNA-Seq data. What next?
 
 TL;DR:
 ---------
-Tessa (@bluegenes) wrote an automated pipeline to do any/all of these steps in an automated fashion, with only a single command from you (ok, two commands, if you count installation). Check out the info for MakeMyTranscriptome (MMT) `here <https://github.com/bluegenes/makeMyTranscriptome/wiki>`__. MMT will be presented at the February or March SIO-BUG meeting.
+At the February meeting, Tessa will present her pipeline to do any/all of these steps in an automated fashion, with only a single command from you (ok, two commands, if you count installation). Check out the info for MakeMyTranscriptome (MMT) `here <https://github.com/bluegenes/makeMyTranscriptome/wiki>`__.
 
 Read Cleaning and Trimming
 --------------------------
