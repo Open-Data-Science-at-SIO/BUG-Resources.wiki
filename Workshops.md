@@ -1,3 +1,1 @@
-Data Carpentry
-Software Carpentry
-Titus Brown - Genomics topic of our choosing
+We are looking forward to hosting a number of computing and bioinformatics workshops in the spring quarter, check back soon!
