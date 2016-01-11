@@ -22,6 +22,4 @@ What we'll be doing:
     - Discuss UCSD Library resource workshop
     - Review Resource Topic wishlist to add important items
 
-[[Past Project Meets]]
-
 [[How to contribute documents]] 
