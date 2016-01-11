@@ -17,9 +17,10 @@ ___
 
 ###### February 2016
 -    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland)
+-    **Make My Transcriptome**: an automated pipeline for *de novo* transcriptomics (Tessa Pierce)
 
 ###### March 2016
--    **Make My Transcriptome**: an automated pipeline for de novo transcriptomics (Tessa Pierce)
+
 
 ### past
 ***
@@ -33,5 +34,4 @@ ___
 -    **jupyter notebook**: digital notebooks for logging work, collaborating, and publishing for reproducibility (Luke Thompson- UCSD)
 
 ###### December 2015 (Canceled)
-
 
