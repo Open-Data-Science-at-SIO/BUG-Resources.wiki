@@ -13,11 +13,11 @@ ___
 
 #### Next meet: 
 #####Thursday, Jan 21 2016, at 3:30pm, come to the 2nd floor atrium of [Hubbs Hall](https://www.google.com/maps/place/32%C2%B052'02.9%22N+117%C2%B015'12.6%22W/@32.8674661,-117.2540575,19z/data=!3m1!4b1!4m2!3m1!1s0x0:0x0)
-Agenda:
+What we'll be doing:
 
-1. Open Question Invite - working on a project, starting an analysis- All questions from where is the on-switch and up welcome.  Someone in the room *just might be able to help you out.*
+1. **Open! Question! Invite!**  Working on a project, starting an analysis? All questions are welcome.  Someone in the room *just might be able to help you out.* 
 
-2. Planning and writing
+2. **Resource planning and writing**
     - Start planning spring Genomics workshop invite ($$,date,topic poll)
     - Discuss UCSD Library resource workshop
     - Review Resource Topic wishlist to add important items
