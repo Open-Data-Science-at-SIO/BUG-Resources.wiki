@@ -6,6 +6,5 @@ Welcome to home repository for the Scripps Institution of Oceanography Bioinform
 
 Our mission is to facilitate information exchange and networking within the UCSD-SIO-NOAA bioinformatics community.  
 ___
-Similar and complementary to:
 
-SDBUS  http://sdcsb.ucsd.edu/san-diego-bioinformatics-users-series-sdbus/
+For more info, check out the links on the right!
