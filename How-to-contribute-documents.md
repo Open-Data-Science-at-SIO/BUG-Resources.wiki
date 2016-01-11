@@ -1,5 +1,5 @@
 #### General formatting guidelines
-1. Tutorials: Use [[Diamond tutorial]] as model for the style and how to credit contributors (you!) 
+1. Tutorials: Use [[Diamond tutorial]] `Diamond tutorial <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/diamond_blast.rst>` as model for the style and how to credit contributors (you!) 
 - If you aren't finished put *In Progress* at the top see [[getting started with python]]
 
 #### Submission 
