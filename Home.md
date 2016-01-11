@@ -1,4 +1,4 @@
-Welcome to home repository for the Scripps Institution of Oceanography Bioinformatics Users Group:
+Welcome to home repository for the Scripps Institution of Oceanography Bioinformatics Users Group
 # SIO-BUG
 
 Mission:
