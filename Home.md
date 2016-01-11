@@ -4,9 +4,7 @@ Welcome to home repository for the Scripps Institution of Oceanography Bioinform
 
 
 
-Mission:
-
-An informal facilitation of information exchange and networking within the UCSD-SIO-NOAA bioinformatics community.  
+Our mission is to facilitate information exchange and networking within the UCSD-SIO-NOAA bioinformatics community.  
 ___
 Similar and complementary to:
 
