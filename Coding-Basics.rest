@@ -6,7 +6,7 @@ Need to get started with coding? First, check our main events page to see if the
 Learning the Shell (Unix/Linux) 
 --------------------------------
 **Beginner:**
-First, learn some shell basics so you can navigate files on Linux (most external servers) and Unix (macs) computers from the command line. Check out this `online interactive tutorial <http://rik.smith-unna.com/command_line_bootcamp/?id=1jyyfaqsjdw>`__.
+First, learn some shell basics so you can navigate files on Linux (most external servers) and Unix (mac) computers from the command line. Check out this `online interactive tutorial <http://rik.smith-unna.com/command_line_bootcamp/?id=1jyyfaqsjdw>`__.
 
 **Intermediate:**
 If you start using a lot of command-line programs, you may want to learn a bit more for automation and file manipulation.
@@ -21,7 +21,7 @@ Python
 ------------------------------
 There's a python course now taught annually at SIO. Course resources will be linked soon.
 
-The `Jupyter notebook <http://jupyter.org>`__ provides an interactive interface for working with python, and doubles as a lab notebook to save your progress. 
+The `Jupyter notebook <http://jupyter.org>`__ provides an interactive interface for working with python, and doubles as a lab notebook to save your progress. Here's a tutorial for running the notebook `from a remote server <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/running-jupyter-notebook-remotely.rst>`__.
 
 **Python 2 or Python 3?** 
 If you're new, I'd recommend learning python3. While there are still a number of servers that haven't switched over yet, the advantages are significant enough that most new software is being written in python3. There are a few syntax incompatibilities, but they're not too difficult to learn once you're familiar with python.
@@ -48,4 +48,3 @@ Check out the R users group meetings! `listserv link <https://siomail.ucsd.edu/m
 Perl
 ----------------------
 - Can a perl user please recommend some good intro resources?
-
