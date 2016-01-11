@@ -12,31 +12,25 @@ ___
 
 
 ###### January 2016 
--    Introduction of group GitHub
--    Tristan Carland
+-    **Bioinformatic tales and tools** Tristan Carland (UCSD & Illumina)
+-    **Introduction of SIO-BUG GitHub**
 
 ###### February 2016
--    Terry Gaasterland
+-    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland)
 
 ###### March 2016
--    Tessa Pierce: Make My Transcriptome
-
-######  Spring 2016 
--    **JGI genome browser**
--    **TransRate**: reference free quality assessment of de-novo transcriptome assemblies
--    **BUSCO**: assessing genome assembly and annotation completeness with single-copy orthologs
+-    **Make My Transcriptome**: an automated pipeline for de novo transcriptomics (Tessa Pierce)
 
 ### past
 ***
 ###### October 2015
--    **Sequencing resources at SIO**: the IGM core facility
--    **Amazon Web Services**: Cloud computing - a brief high-level overview
+-    **Sequencing resources at SIO**: the IGM core facility (Kristen Jepsen, UCSD IGM)
+-    **Amazon Web Services**: Cloud computing - a brief high-level overview (Heater Matson- Amazon)
 
 ###### November 2015 
--    **Diamond**: Fast and sensitive protein alignment algorithm - Sheila Podell
+-    **Diamond**: Fast and sensitive protein alignment algorithm (Sheila Podell, SIO-UCSD)
 
--    **ipython notebook**: digital notebooks for logging work, collaborating, and publishing for reproducibility, 
-     [e.g. the published future!?!](http://www.nature.com/news/interactive-notebooks-sharing-the-code-1.16261)
+-    **jupyter notebook**: digital notebooks for logging work, collaborating, and publishing for reproducibility (Luke Thompson- UCSD)
 
 ###### December 2015 (Canceled)
 
