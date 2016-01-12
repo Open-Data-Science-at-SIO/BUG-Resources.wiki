@@ -11,6 +11,8 @@
 - [[Coding Basics]]
 - [[Using Diamond for BLAST-like searches]]
 
+- [[Tools: recommendations, miscellany]]
+
 *Coming soon*
 - Markup Languages (e.g. in R, Markdown)
 - Jupyter notebooks
