@@ -1,4 +1,4 @@
-##### The group is constantly gettig lots of recommendations for programs you can use. 
+##### The group is constantly getting lots of recommendations for programs you can use. 
 
 ### What makes a good recommendation?
 - tool is free 
