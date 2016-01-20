@@ -22,3 +22,9 @@ What we'll be:
 
 
 [[How to contribute documents]] 
+
+Planned meet dates:
+Feb 04 2016
+Feb 18 2016
+March 3 2016
+March 17 2016
