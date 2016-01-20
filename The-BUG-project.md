@@ -11,9 +11,11 @@ We're looking for folk who will make a cheatsheet or tutorial, or perhaps just h
 We meet biweekly for ~2 hours, drop in whenever for as long as you want!  Email [Jess](mailto:jmblanton@ucsd.edu) if you'd like to make sure to get updates on the meetup.
 ___
 
-#### Next meet: 
-##### Thursday, Jan 21 2016, at 3:30pm, come to the 2nd floor atrium of Hubbs Hall [(map)](https://goo.gl/maps/8nSkaprQB182)
-** What we'll be doing: **
+### Next meet: 
+#### Thursday, Jan 21 2016, at 3:30pm
+#### Come to the 2nd floor atrium of Hubbs Hall [(map)](https://goo.gl/maps/8nSkaprQB182)
+
+**What we'll be doing:**
 
 1. Constructing a list of the tutorial/resource topics would be most useful for the SIO community
 1. Going over how to write a tutorial for our repo in markdown or restructuredtext, and how to use github. 
