@@ -13,7 +13,7 @@ ___
 
 #### Next meet: 
 ##### Thursday, Jan 21 2016, at 3:30pm, come to the 2nd floor atrium of Hubbs Hall [(map)](https://goo.gl/maps/8nSkaprQB182)
-What we'll be:
+** What we'll be doing: **
 
 1. Constructing a list of the tutorial/resource topics would be most useful for the SIO community
 1. Going over how to write a tutorial for our repo in markdown or restructuredtext, and how to use github. 
