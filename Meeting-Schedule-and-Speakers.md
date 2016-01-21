@@ -11,9 +11,6 @@ ___
 ***
 
 
-###### January 2016 
--    **Bioinformatic tales and tools** Tristan Carland (UCSD & Illumina)
--    **Introduction of SIO-BUG GitHub**
 
 ###### February 2016
 -    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland)
@@ -36,3 +33,6 @@ ___
 
 ###### December 2015 (Canceled)
 
+###### January 2016 
+-    **Bioinformatic tales and tools** Tristan Carland (UCSD & Illumina)
+-    **Introduction of SIO-BUG GitHub**
