@@ -1,10 +1,10 @@
 ### About Us
 - [[Organizers and Contributors]]
-- [[The BUG project]]
 - [[Home]]
 
 ### Events
 - [[Meeting Schedule and Speakers]]
+- [[The BUG project]]
 - [[Workshops]]
 
 ### Resource Topics
