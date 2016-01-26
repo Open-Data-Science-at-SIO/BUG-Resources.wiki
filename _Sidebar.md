@@ -19,7 +19,7 @@
    - Markdown documents
    - Digital notebooks - jupyter (ipython)
    - [Languages to learn](coding basics)
-   - General computing 
+   - [[General computing]]
    - Data management
    - Bioinformatics wrapper pkgs
    - Data Quality check, trimming, filtering
