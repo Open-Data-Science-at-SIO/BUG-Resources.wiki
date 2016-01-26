@@ -1,55 +1,4 @@
 # Resource Topics
-### TOOLS/TECHNIQUES
-[[Tools: miscellaneous recommendations]]
-
-**Markdown documents**
-   * [R markdown](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
-   * [reStructuredText (RST)](http://github.com/ralsina/rst-cheatsheet/raw/master/rst-cheatsheet.pdf)
-   * [Github-flavored-markdown](https://help.github.com/articles/github-flavored-markdown/) ([example](https://github.com/SIO-BUG/BUG-Resources/blob/master/cheatsheets/Markdown_guide.md))
-
-**Digital notebooks - jupyter (ipython)**
-   * Introduction and online playground
-   * Running a remote notebook
-   * Using multiple languages (kernals)
-
-**[Languages: coding basics](Coding Basics)**
-   * bash
-   * python
-   * perl
-   * R
-   * SQL
-
-**General computing**
-   * Shell essentials: [The Shell, by ctb](https://raw.githubusercontent.com/ngs-docs/2015-shell-genomics/gh-pages/README.rst)
-   * Version control with git / github
-   * File manipulation in bash
-   * File manipulation in R
-
-**Data management**
-
-**Bioinformatics wrapper pkgs**
-   * BioJava
-   * Biopython
-   * Bioconductor
-
-**Data Quality check, trimming, filtering**
-   * [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc)
-   * [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
-   * [PRINSEQ](http://prinseq.sourceforge.net/manual.html)
- 
-**Clustering methods and visualization**
-   * Network analyses
-   * k-means analysis
-
-**Visualization methods**
-   * Inkscape 
-
-***
-
-### COMPUTING RESOURCES
-   * UCSD Triton cluster
-   * Extreme Science and Engineering Discovery Environment - XSEDE
-   * Amazon Web Services - AWS
 
 ***
 
@@ -107,3 +56,57 @@
 ### EXPRESSION ANALYSIS
    * DESeq2: differential expression
    * Tuxedo suite
+
+***
+
+### COMPUTING TOOLS & TECHNIQUES
+[[Tools: miscellaneous recommendations]]
+
+**Markdown documents**
+   * [R markdown](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
+   * [reStructuredText (RST)](http://github.com/ralsina/rst-cheatsheet/raw/master/rst-cheatsheet.pdf)
+   * [Github-flavored-markdown](https://help.github.com/articles/github-flavored-markdown/) ([example](https://github.com/SIO-BUG/BUG-Resources/blob/master/cheatsheets/Markdown_guide.md))
+
+**Digital notebooks - jupyter (ipython)**
+   * Introduction and online playground
+   * Running a remote notebook
+   * Using multiple languages (kernals)
+
+**[Languages: coding basics](Coding Basics)**
+   * bash
+   * python
+   * perl
+   * R
+   * SQL
+
+**General computing**
+   * Shell essentials: [The Shell, by ctb](https://raw.githubusercontent.com/ngs-docs/2015-shell-genomics/gh-pages/README.rst)
+   * Version control with git / github
+   * File manipulation in bash
+   * File manipulation in R
+
+**Data management**
+
+**Bioinformatics wrapper pkgs**
+   * BioJava
+   * Biopython
+   * Bioconductor
+
+**Data Quality check, trimming, filtering**
+   * [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc)
+   * [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+   * [PRINSEQ](http://prinseq.sourceforge.net/manual.html)
+ 
+**Clustering methods and visualization**
+   * Network analyses
+   * k-means analysis
+
+**Visualization methods**
+   * Inkscape 
+
+***
+
+### COMPUTING RESOURCES
+   * UCSD Triton cluster
+   * Extreme Science and Engineering Discovery Environment - XSEDE
+   * Amazon Web Services - AWS
