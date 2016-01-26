@@ -2,6 +2,8 @@
 
 Jess, Tessa, Sheila, Eric, Lisa, Nastassia and Tiago hashed out some basic structure to the resources, ideas about workshops, and upcoming meetings.  Big picture coming into focus with the help of diverse perspectives!
 
+Next steps - prioritizing resources to flush out, and standardizing form.
+
 **1/6/16**
 
 *Jess and Tessa got mad productive!*
