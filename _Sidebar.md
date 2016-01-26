@@ -16,15 +16,15 @@
 # Resource Topics
 [[full directory]]
 ### TOOLS/TECHNIQUES
-   - **Markdown documents**
-   - **Digital notebooks - jupyter (ipython)**
-   - **Languages to learn**
-   - **General computing** 
-   - **Data management**
-   - **Bioinformatics wrapper pkgs**
-   - **Data Quality check, trimming, filtering**
-   - **Clustering methods and visualization**
-   - **Visualization methods**
+   - Markdown documents
+   - Digital notebooks - jupyter (ipython)
+   - [Languages to learn](coding basics)
+   - General computing 
+   - Data management
+   - Bioinformatics wrapper pkgs
+   - Data Quality check, trimming, filtering
+   - Clustering methods and visualization
+   - Visualization methods
 
 ### ASSEMBLY/MAPPING
 
@@ -41,4 +41,3 @@
 ### [GENOME] WEB ANALYSIS PORTALS
 
 ### EXPRESSION ANALYSIS
-
