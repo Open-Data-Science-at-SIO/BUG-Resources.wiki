@@ -8,12 +8,15 @@
    * [Github-flavored-markdown](https://help.github.com/articles/github-flavored-markdown/) ([example](https://github.com/SIO-BUG/BUG-Resources/blob/master/cheatsheets/Markdown_guide.md))
 
 **Digital notebooks - jupyter (ipython)**
+   * Introduction and online playground
+   * Running a remote notebook
+   * Using multiple languages (kernals)
 
 **[Languages: coding basics](Coding Basics)**
    * python
    * perl
-   * SQL
    * R
+   * SQL
 
 **General computing**
    * Shell essentials: [The Shell, by ctb](https://raw.githubusercontent.com/ngs-docs/2015-shell-genomics/gh-pages/README.rst)
