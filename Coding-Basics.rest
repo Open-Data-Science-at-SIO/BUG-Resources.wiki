@@ -1,6 +1,6 @@
 *in progress, more resources coming soon*
 
-Need to get started with coding? First, check our main events page to see if there are any upcoming workshops at SIO or UCSD. If not, online and on-campus resources are linked below.
+Need to get started with coding? First, check our main events page to see if there are any upcoming `workshops at SIO <https://github.com/SIO-BUG/BUG-Resources/wiki/Workshops>`_ or `workshops at the UCSD library <http://ucsd.libguides.com/data-services/upcoming-workshops>`_. If not, online and other on-campus resources are linked below.
 
 
 Learning the Shell (Unix/Linux) 
