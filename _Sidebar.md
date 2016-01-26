@@ -10,7 +10,7 @@
 - [[Workshops]]
 
 ### UCSD community resources and networks
-- [[Bioinformatics-using laboratory groups]]
+- [[Bioinformatics laboratory groups]]
 - [[Other: Programs, Centers, and Symposia]]
 
 # Resource Topics
