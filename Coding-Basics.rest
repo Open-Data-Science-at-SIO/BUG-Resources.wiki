@@ -19,19 +19,19 @@ R remains the most commonly used language for statistics and visualization, so l
 
 Python
 ------------------------------
-There's a python course now taught annually at SIO. Course resources will be linked soon.
-
-The `Jupyter notebook <http://jupyter.org>`__ provides an interactive interface for working with python, and doubles as a lab notebook to save your progress. Here's a tutorial for running the notebook `from a remote server <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/running-jupyter-notebook-remotely.rst>`__.
-
 **Python 2 or Python 3?** 
 If you're new, I'd recommend learning python3. While there are still a number of servers that haven't switched over yet, the advantages are significant enough that most new software is being written in python3. There are a few syntax incompatibilities, but they're not too difficult to learn once you're familiar with python.
 
-Coursera, udacity, etc teach python courses. See this `post <http://www.gettinggeneticsdone.com/2012/09/learn-r-and-python-and-have-fun-doing-it.html>`__ for some suggestions.
+1. There's a python course now taught annually at SIO. Course resources will be linked soon.
+
+2. The `Jupyter notebook <http://jupyter.org>`__ provides an interactive interface for working with python, and doubles as a lab notebook to save your progress. Here's a tutorial for running the notebook `from a remote server <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/running-jupyter-notebook-remotely.rst>`__.
+
+3. Coursera, udacity, etc teach python courses. See this `post <http://www.gettinggeneticsdone.com/2012/09/learn-r-and-python-and-have-fun-doing-it.html>`__ for some suggestions.
 
 Online resources for people *without* previous coding experience:
 
 - `Learn Python the Hard Way <http://learnpythonthehardway.org/book>`__
-- `Learn Python <http://www.learnpython.org>`__ Interactive Tutorial
+- `Learn Python Interactive Tutorial <http://www.learnpython.org>`__
 
 ..and for people *with* previous coding experience:
 
@@ -40,11 +40,15 @@ Online resources for people *without* previous coding experience:
 
 R
 ---------------------
-R is especially important for stats, visualization, or differential expression work.
+R is especially important for stats, visualization, or differential expression work. Here are a few very useful links:
+
+- `Rstudio webinars <https://www.rstudio.com/resources/webinars>`_
+- `R markdown cheatsheet <https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf>`_ 
 
 Check out the R users group meetings! `listserv link <https://siomail.ucsd.edu/mailman/listinfo/r-users>`__
 
 
 Perl
 ----------------------
-- Can a perl user please recommend some good intro resources?
+Sheila Podell highly recommends this book
+   "Learning Perl: Making Easy Things Easy & Hard Things Possible" by Randal Schwartz and Tom Phoenix
