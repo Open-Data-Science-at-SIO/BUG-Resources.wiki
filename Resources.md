@@ -2,8 +2,7 @@ We're gathering useful info all the time that we hope are useful to the communit
 
 - [Using Diamond for BLAST-like searches](Using Diamond for BLAST-like searches)
 - [The Shell, by ctb](https://raw.githubusercontent.com/ngs-docs/2015-shell-genomics/gh-pages/README.rst)
-- [Getting started with python](Getting started with python)
-- [Getting started with R](Getting started with R)
+- [[Coding basics]]
 - [Using the Triton cluster](Using the Triton cluster)
    - XSEDE
 - [Computing resources](Computing resources)
