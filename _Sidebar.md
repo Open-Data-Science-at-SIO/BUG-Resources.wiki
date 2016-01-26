@@ -18,7 +18,7 @@
 ### TOOLS/TECHNIQUES
    - Markdown documents
    - Digital notebooks - jupyter (ipython)
-   - [Languages to learn](coding basics)
+   - [Languages: coding basics](coding basics)
    - General computing
    - Data management
    - Bioinformatics wrapper pkgs
