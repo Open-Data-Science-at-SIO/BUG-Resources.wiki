@@ -33,7 +33,7 @@
 
 **Clustering methods and visualization**
 
-**visualization methods**
+**Visualization methods**
 
 **Assembly/mapping**
 
