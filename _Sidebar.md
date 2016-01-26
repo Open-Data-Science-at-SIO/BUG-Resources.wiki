@@ -15,27 +15,42 @@
 
 # Resource Topics
 [[full outline]]
+# Resource Topics
 ### TOOLS/TECHNIQUES
 
-**Markdown**
+**Markdown documents**
 
 **Digital notebooks - jupyter (ipython)**
 
 **Languages to learn**
 
-**General computing**
- 
+**General computing** 
+
 **Data management**
 
 **Bioinformatics wrapper pkgs**
 
 **Data Quality check, trimming, filtering**
 
-**Clustering methods and visualization**
+**clustering methods and visualization**
 
 **Visualization methods**
 
-**Assembly/mapping**
+### ASSEMBLY/MAPPING
+
+### POPULATION GENETICS
+
+### PHYLOGENETICS
+ 
+### ANNOTATION
+
+### MICROBIAL DIVERSITY
+
+### MICROBIAL GENOME ANALYSIS
+
+### [GENOME] WEB ANALYSIS PORTALS
+
+### EXPRESSION ANALYSIS
 
 
 
