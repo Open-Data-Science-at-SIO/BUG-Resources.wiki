@@ -1,7 +1,7 @@
 # Resource Topics
 ### TOOLS/TECHNIQUES
 
-**Markdown**
+**Markdown documents**
    * R markdown
    * RST
    * (Git)
@@ -14,7 +14,7 @@
    * SQL
    * R
 
-General computing 
+**General computing**
    * git / github
    * shell essentials
    *  file manipulation
