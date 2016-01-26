@@ -30,9 +30,10 @@
    * Bioconductor
 
 **Data Quality check, trimming, filtering**
-   * FastQC
-   * Trimmomatic
-
+   * [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc)
+   * [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+   * [PRINSEQ](http://prinseq.sourceforge.net/manual.html)
+ 
 **Clustering methods and visualization**
    * Network analyses
    * k-means analysis
