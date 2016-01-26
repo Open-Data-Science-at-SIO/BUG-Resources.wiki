@@ -22,9 +22,8 @@
 **General computing**
    * Shell essentials: [The Shell, by ctb](https://raw.githubusercontent.com/ngs-docs/2015-shell-genomics/gh-pages/README.rst)
    * Version control with git / github
-   * File manipulation
-      * in bash
-      * in R
+   * File manipulation in bash
+   * File manipulation in R
 
 **Data management**
 
