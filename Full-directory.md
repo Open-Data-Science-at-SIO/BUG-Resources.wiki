@@ -9,14 +9,14 @@
 
 **Digital notebooks - jupyter (ipython)**
 
-**Languages to learn**
+**Languages to learn [[Coding Basics]]**
    * python
    * perl
    * SQL
    * R
 
 **General computing**
-   * Shell essentials: [[Coding Basics]]
+   * Shell essentials: [The Shell, by ctb](https://raw.githubusercontent.com/ngs-docs/2015-shell-genomics/gh-pages/README.rst)
    * Version control with git / github
    * File manipulation
       * in bash
