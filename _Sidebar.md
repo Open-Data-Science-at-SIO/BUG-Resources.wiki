@@ -16,24 +16,15 @@
 # Resource Topics
 [[full outline]]
 ### TOOLS/TECHNIQUES
-
-**Markdown documents**
-
-**Digital notebooks - jupyter (ipython)**
-
-**Languages to learn**
-
-**General computing** 
-
-**Data management**
-
-**Bioinformatics wrapper pkgs**
-
-**Data Quality check, trimming, filtering**
-
-**clustering methods and visualization**
-
-**Visualization methods**
+   - **Markdown documents**
+   - **Digital notebooks - jupyter (ipython)**
+   - **Languages to learn**
+   - **General computing** 
+   - **Data management**
+   - **Bioinformatics wrapper pkgs**
+   - **Data Quality check, trimming, filtering**
+   - **Clustering methods and visualization**
+   - **Visualization methods**
 
 ### ASSEMBLY/MAPPING
 
@@ -51,27 +42,9 @@
 
 ### EXPRESSION ANALYSIS
 
-
-
-
-
-
-
-
 - [[Transcriptomic analysis]]
 - [[Coding Basics]]
 - [[Using Diamond for BLAST-like searches]]
 
 - [[Tools: miscellaneous recommendations]]
 
-*Coming soon*
-- Markup Languages (e.g. in R, Markdown)
-- Jupyter notebooks
-- Getting started with python
-- Getting started with R
-- Using the Triton cluster
-  - XSEDE
-- Computing resources
-   - Amazon Web Services AWS
-- Version control with git
-- Genomic Analyses
