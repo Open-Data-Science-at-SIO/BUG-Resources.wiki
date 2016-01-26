@@ -79,3 +79,16 @@
 ### EXPRESSION ANALYSIS
    * DESeq2: differential expression
    * Tuxedo suite
+
+
+*Coming soon*
+- Markup Languages (e.g. in R, Markdown)
+- Jupyter notebooks
+- Getting started with python
+- Getting started with R
+- Using the Triton cluster
+  - XSEDE
+- Computing resources
+   - Amazon Web Services AWS
+- Version control with git
+- Genomic Analyses
