@@ -3,9 +3,9 @@
 [[Tools: miscellaneous recommendations]]
 
 **Markdown documents**
-   * R markdown
-   * RST
-   * (Git)
+   * [R markdown](https://www.rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
+   * [reStructuredText (RST)](http://github.com/ralsina/rst-cheatsheet/raw/master/rst-cheatsheet.pdf)
+   * [Github-flavored-markdown](https://help.github.com/articles/github-flavored-markdown/)
 
 **Digital notebooks - jupyter (ipython)**
 
