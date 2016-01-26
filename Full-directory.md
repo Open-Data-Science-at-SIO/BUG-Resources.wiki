@@ -9,7 +9,7 @@
 
 **Digital notebooks - jupyter (ipython)**
 
-**[Languages: Coding basics](Coding Basics)**
+**[Languages: coding basics](Coding Basics)**
    * python
    * perl
    * SQL
