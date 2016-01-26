@@ -15,7 +15,6 @@
 
 # Resource Topics
 [[full outline]]
-# Resource Topics
 ### TOOLS/TECHNIQUES
 
 **Markdown documents**
