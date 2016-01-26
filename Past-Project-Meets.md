@@ -1,4 +1,8 @@
-**1/6/15 starting agenda**
+**1/21/16**
+
+Jess, Tessa, Sheila, Eric, Lisa, Nastassia and Tiago hashed out some basic structure to the resources, ideas about workshops, and upcoming meetings.  Big picture coming into focus with the help of diverse perspectives!
+
+**1/6/16**
 
 *Jess and Tessa got mad productive!*
 
