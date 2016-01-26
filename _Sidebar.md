@@ -14,6 +14,7 @@
 - [[Other: Programs, Centers, and Symposia]]
 
 # Resource Topics
+[[full outline]]
 ### TOOLS/TECHNIQUES
 **Markdown**
    * R markdown
