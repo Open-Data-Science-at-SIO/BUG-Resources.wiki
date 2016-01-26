@@ -1,7 +1,8 @@
-**We are looking forward to hosting a number of practical computing and bioinformatics intensives in the spring quarter.**
-Check back later for details!
+**We are looking forward to hosting a number of practical computing and bioinformatics intensives.**
 
-Currently we're in contact with folk with experience with the following workshops, with the hopes of holding up to 3 workshops this spring:
+Email us if you have suggestions, and Check back later for details!
+
+Currently we're in contact with folk with experience with the following workshops, with the hopes of holding up to 3 workshops in the spring quarter of 2016:
 
   1. StrataG: Eric Archer
 
@@ -17,8 +18,7 @@ Currently we're in contact with folk with experience with the following workshop
       - Qiime / MOTHUR
       - Shotgun metagenomes
 
+***
 
-**Email us if you have suggestions.**
-
-
-
+Also check out [Data Workshops at the UCSD library](http://ucsd.libguides.com/data-services/upcoming-workshops)
+(Software Carpentry, Intro to R for Genomics)
