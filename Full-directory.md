@@ -9,7 +9,7 @@
 
 **Digital notebooks - jupyter (ipython)**
 
-**Languages to learn [[Coding Basics]]**
+**Languages to learn: [[Coding Basics]]**
    * python
    * perl
    * SQL
