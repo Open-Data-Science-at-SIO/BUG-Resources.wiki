@@ -42,9 +42,3 @@
 
 ### EXPRESSION ANALYSIS
 
-- [[Transcriptomic analysis]]
-- [[Coding Basics]]
-- [[Using Diamond for BLAST-like searches]]
-
-- [[Tools: miscellaneous recommendations]]
-
