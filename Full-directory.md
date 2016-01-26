@@ -13,6 +13,7 @@
    * Using multiple languages (kernals)
 
 **[Languages: coding basics](Coding Basics)**
+   * bash
    * python
    * perl
    * R
