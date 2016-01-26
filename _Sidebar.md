@@ -14,7 +14,7 @@
 - [[Other: Programs, Centers, and Symposia]]
 
 # Resource Topics
-[[full outline]]
+[[full directory]]
 ### TOOLS/TECHNIQUES
    - **Markdown documents**
    - **Digital notebooks - jupyter (ipython)**
