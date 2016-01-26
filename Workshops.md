@@ -20,5 +20,5 @@ Currently we're in contact with folk with experience with the following workshop
 
 ***
 
-Also check out [Data Workshops at the UCSD library](http://ucsd.libguides.com/data-services/upcoming-workshops)
+Also check out [Data Workshops at the UCSD library](http://ucsd.libcal.com/calendar/workshops/)
 (Software Carpentry, Intro to R for Genomics)
