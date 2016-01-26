@@ -18,7 +18,7 @@ Currently we're in contact with folk with experience with the following workshop
       - Shotgun metagenomes
 
 
-Email us if you have suggestions.
+**Email us if you have suggestions.**
 
 
 
