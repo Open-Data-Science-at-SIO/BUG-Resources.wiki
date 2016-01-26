@@ -13,6 +13,7 @@
 - [[Bioinformatics-using laboratory groups]]
 - [[Other: Programs, Centers, and Symposia]]
 
+# Resource Topics
 ### TOOLS/TECHNIQUES
 **Markdown**
    * R markdown
