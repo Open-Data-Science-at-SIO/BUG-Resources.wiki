@@ -16,21 +16,21 @@
    * R
 
 **General computing**
-   * shell essentials: [[Coding Basics]]
+   * Shell essentials: [[Coding Basics]]
    * Version control with git / github
-   *  file manipulation
+   * File manipulation
       * in bash
       * in R
 
 **Data management**
 
 **Bioinformatics wrapper pkgs**
-   * biojava
-   * biopython
-   * bioconductor
+   * BioJava
+   * Biopython
+   * Bioconductor
 
 **Data Quality check, trimming, filtering**
-   * fastqc (youtube vid + tutorial)
+   * FastQC
    * Trimmomatic
 
 **Clustering methods and visualization**
@@ -43,9 +43,9 @@
 ***
 
 ### COMPUTING RESOURCES
-   * Using the Triton cluster
-   * XSEDE
-   * Amazon Web Services AWS
+   * UCSD Triton cluster
+   * Extreme Science and Engineering Discovery Environment - XSEDE
+   * Amazon Web Services - AWS
 
 ***
 
