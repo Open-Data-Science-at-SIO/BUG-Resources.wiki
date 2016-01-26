@@ -5,8 +5,8 @@
 ### Events
 - [[Meeting Schedule and Speakers]]
 - [[The BUG project]]
-   - how-to write tutorials
-   - how to write topic wikipages
+   - How to write tutorials
+   - How to write topic wikipages
 - [[Workshops]]
 
 ### UCSD community resources and networks
