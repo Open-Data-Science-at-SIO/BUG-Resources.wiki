@@ -17,21 +17,21 @@
 [[full directory]]
 ### ASSEMBLY/MAPPING
 
-### POPULATION GENETICS
+### Poulation genetics
 
-### PHYLOGENETICS
+### Phylogenetics
  
-### ANNOTATION
+### Annotation
 
-### MICROBIAL DIVERSITY
+### Microbial diversity
 
-### MICROBIAL GENOME ANALYSIS
+### Microbial genome analysis
 
-### [GENOME] WEB ANALYSIS PORTALS
+### [Genome] Web analysis portals
 
-### EXPRESSION ANALYSIS
+### Expression analysis
 
-### COMPUTING TOOLS & TECHNIQUES
+### Computing tools & techniques
    - Markdown documents
    - Digital notebooks - jupyter (ipython)
    - [Languages: coding basics](coding basics)
