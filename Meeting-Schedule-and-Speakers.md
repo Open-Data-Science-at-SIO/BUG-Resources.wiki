@@ -15,6 +15,12 @@ ___
 -    **Make My Transcriptome**: an automated pipeline for *de novo* transcriptomics (Tessa Pierce)
 
 ###### March 2016
+-   **TBD**
+
+###### April 2016
+-   **TBD**
+
+###### May 2016
 -   **_TBD-Population genetics and using the strataG R package_** (Eric Archer)
 
 
