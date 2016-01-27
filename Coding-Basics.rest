@@ -50,5 +50,15 @@ Check out the R users group meetings! `listserv link <https://siomail.ucsd.edu/m
 
 Perl
 ----------------------
-Sheila Podell highly recommends this book
-   "Learning Perl: Making Easy Things Easy & Hard Things Possible" by Randal Schwartz and Tom Phoenix
+
+Sheila Podell highly recommends this book:
+
+   **"Learning Perl: Making Easy Things Easy & Hard Things Possible"** by Randal Schwartz and Tom Phoenix
+
+Perhaps worth noting here- it was Larry Wall, creator of Perl that there are three great virtues of a programmer; Laziness, Impatience and Hubris
+
+*Laziness*: The quality that makes you go to great effort to reduce overall energy expenditure. It makes you write labor-saving programs that other people will find useful and document what you wrote so you don't have to answer so many questions about it.
+
+*Impatience*: The anger you feel when the computer is being lazy. This makes you write programs that don't just react to your needs, but actually anticipate them. Or at least pretend to.
+
+*Hubris*: The quality that makes you write (and maintain) programs that other people won't want to say bad things about.
