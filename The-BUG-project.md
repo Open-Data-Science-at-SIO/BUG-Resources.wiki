@@ -17,6 +17,7 @@ ___
 
 **What we'll be doing:**
 Discussing how we we envision contributions to this github, specifically:
+
 1. how to use other folks content and giving correct attribution
 1. how to post your own content with appropriate attribution
 1. basic standardization so the github maintains a nice and useful style
