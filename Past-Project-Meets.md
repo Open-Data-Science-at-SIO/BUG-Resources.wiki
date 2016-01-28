@@ -1,5 +1,11 @@
 **1/21/16**
 
+Loose agenda:
+
+1. Constructing a list of the tutorial/resource topics would be most useful for the SIO community
+1. Going over how to write a tutorial for our repo in markdown or restructuredtext, and how to use github. 
+1. Discussing best ways to standardize contributed documents  
+
 Jess, Tessa, Sheila, Eric, Lisa, Nastassia and Tiago hashed out some basic structure to the resources, ideas about workshops, and upcoming meetings.  Big picture coming into focus with the help of diverse perspectives!
 
 Next steps - prioritizing resources to flush out, and standardizing form.
