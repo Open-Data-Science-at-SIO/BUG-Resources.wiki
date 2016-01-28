@@ -59,7 +59,7 @@
 
 ***
 
-### COMPUTING TOOLS & TECHNIQUES
+### ESSENTIAL and REQUESTED TOOLS & TECHNIQUES
 [[Tools: miscellaneous recommendations]]
 
 **Markdown cheatsheets**
