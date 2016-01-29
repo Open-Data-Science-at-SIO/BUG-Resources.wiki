@@ -27,6 +27,6 @@ Discussing how we we envision contributions to this github, specifically:
 [[How to contribute documents]] 
 
 Planned meet dates:
-- Feb 18 2016 (suggested topic - git version control)
+- Feb 18 2016 (suggested topic - git version control) + open work time
 - March 3 2016
 - March 17 2016
