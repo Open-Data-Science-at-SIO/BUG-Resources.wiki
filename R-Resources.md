@@ -17,6 +17,7 @@ Two good recommended textbooks that are worth working through for R beginners ar
 ## Help
 
 There are a series of [R-Help maillists and special interest groups](https://www.r-project.org/mail.html) that can be useful to subscribe to or search the archives of.
+
 [R-Bloggers](http://www.r-bloggers.com/) is a blog of news, tips, and tutorials that is updated regularly. There is also a maillist and RSS feed so you can always stay in touch.
 
 ## Genetics Packages
