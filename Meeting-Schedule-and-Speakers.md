@@ -10,10 +10,6 @@ ___
 ### upcoming
 ***
 
-###### February 2016
--    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland)
--    **Make My Transcriptome**: an automated pipeline for *de novo* transcriptomics (Tessa Pierce)
-
 ###### March 2016
 -   **TBD**
 
@@ -40,3 +36,7 @@ ___
 ###### January 2016 
 -    **Bioinformatic tales and tools** Tristan Carland (UCSD & Illumina)
 -    **Introduction of SIO-BUG GitHub**
+
+###### February 2016
+-    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland)
+-    **Make My Transcriptome**: an automated pipeline for *de novo* transcriptomics (Tessa Pierce)
