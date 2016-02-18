@@ -12,21 +12,15 @@ We meet biweekly for ~2 hours, drop in whenever for as long as you want!  Email 
 ___
 
 ### Next meet: 
-#### Thursday, Feb 04 2016, at 3:30pm
+#### Friday, Feb 19 2016, at 3:00pm
 #### Come to the 2nd floor atrium of Hubbs Hall [(map)](https://goo.gl/maps/8nSkaprQB182)
 
 **What we'll be doing:**
-Discussing how we we envision contributions to this github, specifically:
-
-1. how to use other folks content and giving correct attribution
-1. how to post your own content with appropriate attribution
-1. basic standardization so the github maintains a nice and useful style
-1. what kinds of formats we'd recommend for contributions (markdowns, jupyter notebooks)
+open work time & reviewing git version control
 
 
 [[How to contribute documents]] 
 
 Planned meet dates:
-- Feb 18 2016 (suggested topic - git version control) + open work time
-- March 3 2016
-- March 17 2016
+- March 4 2016
+- March 18 2016
