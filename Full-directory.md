@@ -22,8 +22,8 @@
 ***
 
 ### PHYLOGENETICS
-
- 
+   * Alignment software MUSCLE MAAFT etcs
+   * Phylogenomics
 ***
 
 ### ANNOTATION
