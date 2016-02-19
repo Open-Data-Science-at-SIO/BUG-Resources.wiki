@@ -22,6 +22,7 @@
 ***
 
 ### PHYLOGENETICS
+
  
 ***
 
@@ -29,6 +30,8 @@
    * blast+ algorithm
    * Diamond algorithm: [[Using Diamond for BLAST-like searches]]
    * NCBI and custom BLAST databases
+   * Taxonomic assignment Databases
+      * Eukaryotic SILVA and PR2
 
 ***
 
