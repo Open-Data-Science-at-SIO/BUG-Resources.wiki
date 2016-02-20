@@ -8,7 +8,7 @@ Come on in!
 
 We're looking for folk who will make a cheatsheet or tutorial, or perhaps just help pretty-up and organize this repository. One-time or continuing participation is totally cool.
 
-We meet biweekly for ~2 hours, drop in whenever for as long as you want!  Email [Jess](mailto:jmblanton@ucsd.edu) if you'd like to make sure to get updates on the meetup.
+We meet biweekly for ~2 hours, drop in whenever for as long as you want!  [**Email Jess**](mailto:jmblanton@ucsd.edu) if you'd like to make sure to get updates on the meetup.
 ___
 
 ### Next meet: 
