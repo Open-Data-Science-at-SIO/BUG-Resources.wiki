@@ -46,7 +46,7 @@
    * Metabolic reconstruction
    * Natural products
    * Variants
-   * Using Mothur and Qiime- solutions to common problema
+   * Using Mothur and Qiime- solutions to common problems
 
 ***
 
