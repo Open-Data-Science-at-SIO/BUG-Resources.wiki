@@ -19,6 +19,13 @@ Currently we're in contact with folk with experience with the following workshop
       - Shotgun metagenomes
 
 ***
+Fall 2016:
+
+  1. Oct 12/13 - command line bioinformatics (topic TBD):  C. Titus Brown
+
+***
+
+
 
 Also check out [Workshops at the UCSD library](http://ucsd.libcal.com/calendar/workshops/)
 (Software Carpentry, Intro to R for Genomics)
