@@ -11,14 +11,17 @@ ___
 ***
 
 ###### March 2016
--   **TBD**
+-   **Searching for hybrid inviability across a hybrid genome using Pool-Seq data** (Thiago Lima, SIO-UCSD)
+
 
 ###### April 2016
 -   **TBD**
 
 ###### May 2016
--   **_TBD-Population genetics and using the strataG R package_** (Eric Archer)
+-   **Population genetics and using the strataG R package** (Eric Archer, NOAA)
 
+###### June 2016
+-   **TBD** Lisa Komoroske, NOAA
 
 ### past
 ***
@@ -38,5 +41,5 @@ ___
 -    **Introduction of SIO-BUG GitHub**
 
 ###### February 2016
--    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland)
--    **Make My Transcriptome**: an automated pipeline for *de novo* transcriptomics (Tessa Pierce)
+-    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland, SIO-UCSD)
+-    **Make My Transcriptome**: an automated pipeline for *de novo* transcriptomics (Tessa Pierce, SIO-UCSD)
