@@ -15,13 +15,13 @@ ___
 
 
 ###### April 2016
--   **TBD**
+-   **TBD** Lisa Komoroske, NOAA *or* Tiago Leal, SIO-UCSD
 
 ###### May 2016
 -   **Population genetics and using the strataG R package** (Eric Archer, NOAA)
 
 ###### June 2016
--   **TBD** Lisa Komoroske, NOAA
+-   **TBD** Lisa Komoroske, NOAA *or* Tiago Leal, SIO-UCSD
 
 ### past
 ***
