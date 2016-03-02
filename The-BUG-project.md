@@ -16,7 +16,7 @@ ___
 #### Come to the 2nd floor atrium of Hubbs Hall [(map)](https://goo.gl/maps/8nSkaprQB182)
 
 **What we'll be doing:**
-open work time - for working on BUG resources, asking questions and sharing experiences
+open work time - for working on BUG resources, asking questions and sharing expertise.
 
 
 [[How to contribute documents]] 
