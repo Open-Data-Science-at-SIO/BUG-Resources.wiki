@@ -10,21 +10,18 @@ ___
 ### upcoming
 ***
 
-###### March 2016
--   **Searching for hybrid inviability across a hybrid genome using Pool-Seq data** (Thiago Lima, SIO-UCSD)
-
-
 ###### April 2016
--   **TBD** Lisa Komoroske, NOAA *or* Tiago Leal, SIO-UCSD
+-   **TBD** Tiago Leal, SIO-UCSD
 
 ###### May 2016
 -   **Population genetics and using the strataG R package** (Eric Archer, NOAA)
 
 ###### June 2016
--   **TBD** Lisa Komoroske, NOAA *or* Tiago Leal, SIO-UCSD
+-   **TBD** Lisa Komoroske, NOAA
 
 ### past
 ***
+
 ###### October 2015
 -    **Sequencing resources at SIO**: the IGM core facility (Kristen Jepsen, UCSD IGM)
 -    **Amazon Web Services**: Cloud computing - a brief high-level overview (Heater Matson- Amazon)
@@ -43,3 +40,8 @@ ___
 ###### February 2016
 -    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland, SIO-UCSD)
 -    **Make My Transcriptome**: an automated pipeline for *de novo* transcriptomics (Tessa Pierce, SIO-UCSD)
+
+###### March 2016
+-   **Searching for hybrid inviability across a hybrid genome using Pool-Seq data** (Thiago Lima, SIO-UCSD)
+
+
