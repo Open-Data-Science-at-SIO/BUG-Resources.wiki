@@ -16,6 +16,7 @@
 ### POPULATION GENETICS
    * RAD-Seq (stacks)
    * Snp analyses/variant calling
+      - [PoolSeq presentation by Thiago Lima](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/TLIMA_SIO_BUG_03_14_16.pdf)
    * Structure
    * Statistical analysis
 
