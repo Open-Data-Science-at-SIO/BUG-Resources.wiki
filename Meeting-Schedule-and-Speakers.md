@@ -11,7 +11,9 @@ ___
 ***
 
 ###### April 2016
--   **Microbial Genomes lightning talks**, Current lineup includes: Tiago Leal, Maitreyi Nagarkar, Sheila Podell, Michelle Shorn, Sarah Smith, Jesse Trawler!
+-   **Microbial Genomes lightning talks**
+
+Current lineup includes: Tiago Leal, Maitreyi Nagarkar, Sheila Podell, Michelle Shorn, Sarah Smith, Jesse Trawler!
 
 
 ###### May 2016
