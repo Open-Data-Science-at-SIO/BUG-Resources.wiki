@@ -11,7 +11,8 @@ ___
 ***
 
 ###### April 2016
--   **TBD** Tiago Leal, SIO-UCSD
+-   **Microbial Genomes lightning talks**, Current lineup includes: Tiago Leal, Maitreyi Nagarkar, Sheila Podell, Michelle Shorn, Sarah Smith, Jesse Trawler!
+
 
 ###### May 2016
 -   **Population genetics and using the strataG R package** (Eric Archer, NOAA)
