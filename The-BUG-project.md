@@ -12,8 +12,8 @@ We meet biweekly for ~2 hours, drop in whenever for as long as you want!  [**Ema
 ___
 
 ### Next meet: 
-#### Thursday, March 17 2016, at 3:30pm
-#### Come to the 2nd floor atrium of Hubbs Hall [(map)](https://goo.gl/maps/8nSkaprQB182)
+#### Thursday, April 7 2016, at 3:30pm
+#### Come to the 2nd floor of Hubbs Hall, NW side.  You'll find us in the Scripps Genome Center [(map)](https://goo.gl/maps/8nSkaprQB182)
 
 **What we'll be doing:**
 open work time - for working on BUG resources, asking questions and sharing expertise.
@@ -21,4 +21,3 @@ open work time - for working on BUG resources, asking questions and sharing expe
 
 [[How to contribute documents]] 
 
-Spring quarter meet dates to be decided soon!
