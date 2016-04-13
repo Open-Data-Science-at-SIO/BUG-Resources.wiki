@@ -1,11 +1,12 @@
 
-For our April 11 meeting, 4 researchers presented their work in short "Lightening" talks, showing us a method and resulting data distilled to 10 minutes.  Check our their slides:
+For our April 11 meeting, 4 researchers all from SIO-UCSD presented their work in short "Lightening" talks, showing us a method and resulting data distilled to 10 minutes.  Check our their slides on these topics:
 
-**Simple phylogenetic binning of metagenomic scaffolds** - Sheila Podell, SIO-UCSD
+**Simple phylogenetic binning of metagenomic scaffolds** - Sheila Podell
 
-**Analyzing genomes for natural product potential** - Michelle Schorn, SIO-UCSD
+**Analyzing genomes for natural product potential** - Michelle Schorn
 
-**Obtaining genomes from (mini)metagenomes: assembly, binning and scaffolding** - Tiago Leal, SIO-UCSD
+**Genome and methylome of a diatom revealing genetic flexibility toward a high lipid phenotype** - Jesse Trawler 
 
-Jesse Trawler
+**Assembly, binning and scaffolding of genomes from (mini)metagenomes** - Tiago Leal
+
 
