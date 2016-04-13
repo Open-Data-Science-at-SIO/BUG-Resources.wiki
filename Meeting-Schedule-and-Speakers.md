@@ -10,13 +10,9 @@ ___
 ### upcoming
 ***
 
-###### April 2016
--   **Microbial Genomes lightning talks**
-
-Current lineup includes: Tiago Leal, Maitreyi Nagarkar, Sheila Podell, Michelle Shorn, Sarah Smith, Jesse Trawler!
 
 
-###### May 2016
+###### May 2016      \*date & time change: May 3, 11 AM*
 -   **Population genetics and using the strataG R package** (Eric Archer, NOAA)
 
 ###### June 2016
@@ -24,6 +20,9 @@ Current lineup includes: Tiago Leal, Maitreyi Nagarkar, Sheila Podell, Michelle 
 
 ### past
 ***
+###### April 2016
+-   **Microbial Genomes lightning talks**
+ lineup included: Tiago Leal, Sheila Podell, Michelle Schorn, Jesse Trawler!
 
 ###### October 2015
 -    **Sequencing resources at SIO**: the IGM core facility (Kristen Jepsen, UCSD IGM)
