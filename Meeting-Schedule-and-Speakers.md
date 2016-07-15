@@ -10,16 +10,19 @@ ___
 ### upcoming
 ***
 
+Summer break! 
+Check back in the fall quarter.
 
 
-###### May 2016      \*date & time change: May 3, 11 AM*
--   **Population genetics and using the strataG R package** (Eric Archer, NOAA)
-
-###### June 2016
--   **TBD** Lisa Komoroske, NOAA
 
 ### past
 ***
+###### June 2016
+-   *canceled*
+
+###### May 2016      
+-   **Population genetics and using the strataG R package** (Eric Archer, NOAA)
+
 ###### April 2016
 -   **Microbial Genomes lightning talks**
  lineup included: Tiago Leal, Sheila Podell, Michelle Schorn, Jesse Trawler!
