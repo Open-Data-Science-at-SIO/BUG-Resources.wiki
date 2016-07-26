@@ -25,12 +25,12 @@
 ###### [Genome] Web analysis portals
 ###### Expression analysis
 ###### Computing tools & techniques
-##   - Markdown documents
-##   - Digital notebooks - jupyter (ipython)
-##   - [Languages: coding basics](coding basics)
-##   - General computing
-##   - Data management
-##   - Bioinformatics wrapper pkgs
-##   - Data Quality check, trimming, filtering
-##   - Clustering methods and visualization
-##   - Visualization methods
+   - Markdown documents
+   - Digital notebooks - jupyter (ipython)
+   - [Languages: coding basics](coding basics)
+   - General computing
+   - Data management
+   - Bioinformatics wrapper pkgs
+   - Data Quality check, trimming, filtering
+   - Clustering methods and visualization
+   - Visualization methods
