@@ -18,19 +18,21 @@
    * Snp analyses/variant calling
       - [PoolSeq presentation by Thiago Lima](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/TLIMA_SIO_BUG_03_14_16.pdf)
    * Structure
-   * Statistical analysis
+   * Statistical analysis with 
+      - [*strataG* R package by Eric Archer](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Archer_strataG_050316.pdf)
 
 ***
 
 ### PHYLOGENETICS
    * [The CIPRES Science Gateway V. 3.3 - free, online interface for highly used software!](http://www.phylo.org/)
-   * Alignment software MUSCLE MAAFT etcs
+   * Alignment software MUSCLE MAAFT etc
+   * Visualization [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) (desktop download), [iTOL](http://itol.embl.de/) (online with export)
    * Phylogenomics
 
 ***
 
 ### ANNOTATION
-   * blast+ algorithm
+   * BLAST+ algorithm
    * Diamond algorithm: [[Using Diamond for BLAST-like searches]]
    * NCBI and custom BLAST databases
    * Taxonomic assignment Databases
@@ -40,8 +42,10 @@
 
 ### MICROBIAL DIVERSITY
    * Amplicon sequencing and analysis
+       - Presentations from QIIME workshop June 29, 2016 [QIIME_Workflow](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Amplicon_062916_QIIME_Workflow.pdf), [Analysis_Principles](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Amplicon_062916_Analysis_Principles.pdf), [Advanced_Analysis](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Amplicon_062916_Advanced_Analysis.pdf)
    * Shotgun metagenomic analysis
    * Darkhorse
+   * Visualization for metagenomes [Anvi'o](http://merenlab.org/software/anvio/)
 
 ***
 
