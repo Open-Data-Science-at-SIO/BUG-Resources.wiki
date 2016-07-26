@@ -14,24 +14,25 @@
 - [[Other: Programs, Centers, and Symposia]]
 
 # Resource Topics
-[[full directory]]
-### ASSEMBLY/MAPPING
 
-### Poulation genetics
+### [[full directory]]
+## Assembly/Mapping
 
-### Phylogenetics
+## Poulation genetics
+
+## Phylogenetics
  
-### Annotation
+## Annotation
 
-### Microbial diversity
+## Microbial diversity
 
-### [[Microbial genome analysis]]
+## [[Microbial genome analysis]]
 
-### [Genome] Web analysis portals
+## [Genome] Web analysis portals
 
-### Expression analysis
+## Expression analysis
 
-### Computing tools & techniques
+## Computing tools & techniques
    - Markdown documents
    - Digital notebooks - jupyter (ipython)
    - [Languages: coding basics](coding basics)
