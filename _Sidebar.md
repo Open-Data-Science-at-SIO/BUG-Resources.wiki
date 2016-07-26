@@ -16,23 +16,23 @@
 # Resource Topics
 
 ### [[full directory]]
-## Assembly/Mapping
+#### Assembly/Mapping
 
-## Poulation genetics
+#### Poulation genetics
 
-## Phylogenetics
+#### Phylogenetics
  
-## Annotation
+#### Annotation
 
-## Microbial diversity
+#### Microbial diversity
 
-## [[Microbial genome analysis]]
+#### [[Microbial genome analysis]]
 
-## [Genome] Web analysis portals
+#### [Genome] Web analysis portals
 
-## Expression analysis
+#### Expression analysis
 
-## Computing tools & techniques
+#### Computing tools & techniques
    - Markdown documents
    - Digital notebooks - jupyter (ipython)
    - [Languages: coding basics](coding basics)
