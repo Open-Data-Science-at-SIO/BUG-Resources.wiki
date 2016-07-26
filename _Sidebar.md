@@ -16,29 +16,21 @@
 # Resource Topics
 
 ### [[full directory]]
-#### Assembly/Mapping
-
-#### Poulation genetics
-
-#### Phylogenetics
- 
-#### Annotation
-
-#### Microbial diversity
-
-#### [[Microbial genome analysis]]
-
-#### [Genome] Web analysis portals
-
-#### Expression analysis
-
-#### Computing tools & techniques
-   - Markdown documents
-   - Digital notebooks - jupyter (ipython)
-   - [Languages: coding basics](coding basics)
-   - General computing
-   - Data management
-   - Bioinformatics wrapper pkgs
-   - Data Quality check, trimming, filtering
-   - Clustering methods and visualization
-   - Visualization methods
+###### Assembly/Mapping
+###### Population genetics
+###### Phylogenetics
+###### Annotation
+###### Microbial diversity
+###### [[Microbial genome analysis]]
+###### [Genome] Web analysis portals
+###### Expression analysis
+###### Computing tools & techniques
+##   - Markdown documents
+##   - Digital notebooks - jupyter (ipython)
+##   - [Languages: coding basics](coding basics)
+##   - General computing
+##   - Data management
+##   - Bioinformatics wrapper pkgs
+##   - Data Quality check, trimming, filtering
+##   - Clustering methods and visualization
+##   - Visualization methods
