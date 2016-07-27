@@ -10,7 +10,7 @@ Upcoming:
   
   1. Software Carpentry (beginner computing), September 20-21 2016
 
-  1. Command line bioinformatics (topic TBD) with [C. Titus Brown](http://ivory.idyll.org/lab/philosophy.html) Oct 12/13
+  1. Command line bioinformatics (topic TBD) with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) Oct 12/13
  
 Suggested:
 
