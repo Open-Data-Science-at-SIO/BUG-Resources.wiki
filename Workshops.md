@@ -5,11 +5,22 @@ Email us if you have suggestions, and Check back later for details!
 Currently we're in contact with folk with experience with the following workshops, with the hopes of holding up to one workshop each quarter:
 
 
-  1. Software Carpentry (beginner computing)
+***
+Upcoming: 
+  
+  1. Software Carpentry (beginner computing), September 20-21 2016
+
+  1. Command line bioinformatics (topic TBD) with [C. Titus Brown](http://ivory.idyll.org/lab/philosophy.html) Oct 12/13
+ 
+Suggested:
 
   1. Special topic workshop in data analysis (topic TBD by poll)
 
   1. Data Carpentry (More advanced computing)
+
+  1. High Performance Computing on Triton, the supercomputer at UCSD
+
+  1. High Performance Computing on Amazon Cloud Computing
 
   1. Data management /version control/ github (intermediate)
 
@@ -17,15 +28,12 @@ Currently we're in contact with folk with experience with the following workshop
       - Qiime / MOTHUR
       - Shotgun metagenomes
 
-***
-Fall 2016:
-
-  1. Oct 12/13 - command line bioinformatics (topic TBD):  C. Titus Brown
 
 ***
 
 Past
   1. StrataG: Eric Archer, May 3 2016
+  1. Qiime: (organized by Sarah Riviera), June 29 2016
 
 
 
