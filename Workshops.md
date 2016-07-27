@@ -2,9 +2,8 @@
 
 Email us if you have suggestions, and Check back later for details!
 
-Currently we're in contact with folk with experience with the following workshops, with the hopes of holding up to 3 workshops in the spring quarter of 2016:
+Currently we're in contact with folk with experience with the following workshops, with the hopes of holding up to one workshop each quarter:
 
-  1. StrataG: Eric Archer
 
   1. Software Carpentry (beginner computing)
 
@@ -24,6 +23,9 @@ Fall 2016:
   1. Oct 12/13 - command line bioinformatics (topic TBD):  C. Titus Brown
 
 ***
+
+Past
+  1. StrataG: Eric Archer, May 3 2016
 
 
 
