@@ -15,7 +15,7 @@
 
 # Resource Topics
 
-### [[full directory]]
+### [[CLICK HERE FOR FULL LIST]]
 ###### Assembly/Mapping
 ###### Population genetics
 ###### Phylogenetics
