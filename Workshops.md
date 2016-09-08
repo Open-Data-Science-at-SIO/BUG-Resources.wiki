@@ -8,7 +8,7 @@ Currently we're in contact with folk with experience with the following workshop
 ***
 Upcoming: 
   
-  1. Software Carpentry (beginner computing), September 20-21 2016
+  1. [Software Carpentry (beginner computing)](https://ucsdlib.github.io/2016-09-19-UCSD-SIO/), September 20-21 2016
 
   1. Command line bioinformatics (topic TBD) with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) Oct 12/13
  
