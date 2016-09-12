@@ -6,19 +6,19 @@ Currently we're in contact with folk with experience with the following workshop
 
 
 ***
-Upcoming: 
+*Upcoming:*
   
-  1. [Software Carpentry (beginner computing)](https://ucsdlib.github.io/2016-09-19-UCSD-SIO/), September 20-21 2016
+  **1. [Software Carpentry (beginner computing)](https://ucsdlib.github.io/2016-09-19-UCSD-SIO/), September 20-21 2016**
 
-  1. Command line bioinformatics (topic TBD) with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) Oct 12/13
+  **1. Command line bioinformatics, data analysis (topic TBD) with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) Oct 12/13**
  
-Suggested:
+*Suggested:*
 
-  1. Special topic workshop in data analysis (topic TBD by poll)
-
-  1. Data Carpentry (More advanced computing)
+  1. Data Visualization
 
   1. High Performance Computing on Triton, the supercomputer at UCSD
+
+  1. Data Carpentry (More advanced computing)
 
   1. High Performance Computing on Amazon Cloud Computing
 
