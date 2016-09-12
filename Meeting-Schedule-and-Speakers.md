@@ -1,7 +1,7 @@
 
 ___
 # BUG Meetings
-Every second Monday of the month, 12:30-1pm at Hubbs Hall 4500 [(map)](https://goo.gl/maps/6w2v2xMUXu62)
+Every second Monday of the month, 12:30-1:30pm at Hubbs Hall 4500 [(map)](https://goo.gl/maps/6w2v2xMUXu62)
 Our meeting theme is R&R: Research and Resources.
 
 *If you have a topic that you are particularly interested in learning more about, or think might lend itself to useful group discussion, [let us know](Organizers and Contributors)! We are always looking for suggestions of community members and visitors who can speak to the group on various useful topics.* 
@@ -10,8 +10,12 @@ ___
 ### upcoming
 ***
 
-Summer break! 
-Check back in the fall quarter.
+###### September 2016      
+-   **Welcome, prospective on the 2016-17 year** (Jessica Blanton, Tessa Pierce)
+
+###### October 2016      
+
+-   Marine Biology Seminar, Friday October 14 **TBD** (Titus Brown, UC Davis)
 
 
 
