@@ -5,6 +5,8 @@ Email us if you have suggestions, and Check back later for details!
 Currently we're in contact with folk with experience with the following workshops, with the hopes of holding up to one workshop each quarter:
 
 
+
+
 ***
 *Upcoming:*
   
@@ -39,3 +41,12 @@ Past
 
 Also check out [Workshops at the UCSD library](http://ucsd.libcal.com/calendar/workshops/)
 (Software Carpentry, Intro to R for Genomics)
+
+**Off-campus**
+
+1. [Workshop on Microbial Genome Sequencing, Boston MA](http://cfar.globalhealth.harvard.edu/event/save-date-workshop-microbial-genome-sequencing)
+1. [Workshop on Genomics, Cesky Krumlov Czech Republic](http://evomics.org/workshops/workshop-on-genomics/2017-workshop-on-genomics-cesky-krumlov/)
+1. [Workshop on Phylogenomics, Cesky Krumlov Czech Republic](http://evomics.org/2017-workshop-on-phylogenomics-cesky-krumlov/)
+1. [Various workshops at the Joint Genome Institute, Walnut Creek CA](http://mgm.jgi.doe.gov/)
+1. [Various workshops at the Institute for Genome Sciences, Baltimore MD](http://www.igs.umaryland.edu/education/workshops.php)
+1. [Canadian Bioinformatics Workshops, Toronto Canada](https://bioinformatics.ca/workshops/2016)
