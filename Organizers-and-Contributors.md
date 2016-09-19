@@ -9,4 +9,6 @@ Faculty organizers are [**Eric Allen**](eallen@ucsd.edu) and [**Lena Gerwick**](
 #### GitHub Team
 Many thanks to the folk who have created content for this shared resource. Check out [[The BUG Project]] for info about joining in. We'd love to add your name here!
 
-- Jess & Tessa
+- Jessica Blanton
+- Tessa Pierce
+- Raffaela Abbriano
