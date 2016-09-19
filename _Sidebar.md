@@ -4,10 +4,11 @@
 
 ### Events
 - [[Meeting Schedule and Speakers]]
+- [[Workshops]]
 - [[The BUG project]]
    - How to write tutorials
    - How to write topic wikipages
-- [[Workshops]]
+
 
 ### UCSD community resources and networks
 - [[Bioinformatics laboratory groups]]
