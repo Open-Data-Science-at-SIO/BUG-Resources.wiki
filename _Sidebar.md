@@ -8,6 +8,7 @@
 - [[The BUG project]]
    - How to write tutorials
    - How to write topic wikipages
+- [[Logo competition]]
 
 
 ### UCSD community resources and networks
