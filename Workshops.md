@@ -8,7 +8,7 @@ Email us if you have suggestions, and Check back often for details!
 
    1. **Shotgun Metagenomic** with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) and [Harriet Alexander](https://halexand.github.io/), Oct 12/13 -- [Register Here!](https://goo.gl/forms/D9jVidrq4n2eh29J3)
 
-   1. **Data Visualization**, Winter 2017 (Hao Ye)
+   1. **Data Visualization**, Winter 2017 (Hao Ye, possibly in conjunction with SIO/UCSD R Users)
 
    1. **Intro to Transcriptomics**, Spring 2017 (Tessa Pierce)
 
