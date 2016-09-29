@@ -1,22 +1,28 @@
 **We are looking forward to hosting a number of practical computing and bioinformatics intensives.**
 
-Email us if you have suggestions, and Check back later for details!
-
-Currently we're in contact with folk with experience with the following workshops, with the hopes of holding up to one workshop each quarter:
-
-
+Email us if you have suggestions, and Check back often for details!
 
 
 ***
 *Upcoming:*
-  
-  **1. [Software Carpentry (beginner computing)](https://ucsdlib.github.io/2016-09-19-UCSD-SIO/), September 20-21 2016**
 
-  **1. Command line bioinformatics, data analysis (topic TBD) with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) Oct 12/13**
- 
+   1. **Shotgun Metagenomic** with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) and [Harriet Alexander](https://halexand.github.io/), Oct 12/13 -- [Register Here!](https://goo.gl/forms/D9jVidrq4n2eh29J3)
+
+   1. **Data Visualization**, Winter 2017 (Hao Ye)
+
+   1. **Intro to Transcriptomics**, Spring 2017 (Tessa Pierce)
+
+***
+
+*Past:*
+
+   1. **[Software Carpentry (beginner computing)](https://ucsdlib.github.io/2016-09-19-UCSD-SIO/)**, Sep 20-21 2016
+   1. **Qiime** (organized by Sarah Rivera), June 29 2016 -- [QIIME_Workflow](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Amplicon_062916_QIIME_Workflow.pdf), [Analysis_Principles](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Amplicon_062916_Analysis_Principles.pdf), [Advanced_Analysis](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Amplicon_062916_Advanced_Analysis.pdf)
+   1. **StrataG** Eric Archer, May 3 2016 -- [presentation](BUG-Resources/presentations/Archer_strataG_050316.pdf)
+
+***
+
 *Suggested:*
-
-  1. Data Visualization
 
   1. High Performance Computing on Triton, the supercomputer at UCSD
 
@@ -34,8 +40,6 @@ Currently we're in contact with folk with experience with the following workshop
 ***
 
 Past
-  1. StrataG: Eric Archer, May 3 2016
-  1. Qiime: (organized by Sarah Riviera), June 29 2016
 
 
 
