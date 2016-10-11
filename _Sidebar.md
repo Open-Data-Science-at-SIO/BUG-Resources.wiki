@@ -6,6 +6,7 @@
 - [[Meeting Schedule and Speakers]]
 - [[Workshops]]
 - [[The BUG project]]
+   - Meetup schedule
    - How to write tutorials
    - How to write topic wikipages
 - [[Logo competition!]]
