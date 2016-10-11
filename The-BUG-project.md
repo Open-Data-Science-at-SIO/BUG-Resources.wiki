@@ -1,4 +1,5 @@
 A collective effort to make bioinformatics resources more accessible for the greater Scripps Oceanography community.
+These meetings will also serve as an open co-working time for folk to work together or simply in the company of others working with bioinformatic methodologies.
 
 Come on in!
 
@@ -12,11 +13,12 @@ We meet biweekly for ~2 hours, drop in whenever for as long as you want!  [**Ema
 ___
 
 ### Next meet: 
-#### Thursday, April 7 2016, at 3:30pm
+#### Tuesday, October 11 2016, at 3:30pm
 #### Come to the 2nd floor of Hubbs Hall, NW side.  You'll find us in the Scripps Genome Center [(map)](https://goo.gl/maps/8nSkaprQB182)
 
 **What we'll be doing:**
-open work time - for working on BUG resources, asking questions and sharing expertise.
+Getting folk setup for the Shotgun Metagenomics Workshop
+Open work time - for working on BUG resources, asking questions and sharing expertise.
 
 
 [[How to contribute documents]] 
