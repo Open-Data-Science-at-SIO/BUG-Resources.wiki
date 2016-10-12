@@ -6,7 +6,7 @@ Email us if you have suggestions, and Check back often for details!
 ***
 *Upcoming:*
 
-   1. **Shotgun Metagenomic** with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) and [Harriet Alexander](https://halexand.github.io/), Oct 12/13 -- [Register Here!](https://goo.gl/forms/D9jVidrq4n2eh29J3)
+   1. **Shotgun Metagenomic** with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) and [Harriet Alexander](https://halexand.github.io/), Oct 12-13 -- [Register Here!](https://goo.gl/forms/D9jVidrq4n2eh29J3), and [Materials linked here](https://2016-metagenomics-sio.readthedocs.io/en/latest/)
 
    1. **Data Visualization**, Winter 2017 (Hao Ye, possibly in conjunction with SIO/UCSD R Users)
 
