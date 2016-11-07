@@ -16,7 +16,7 @@ ___
 
 ###### November 2016      
 
--   Dr. Nadine Ziemert, University of Tuebingen
+-   **Evolution based computational tools for drug discovery in Actinomycetes** Dr. Nadine Ziemert, University of Tuebingen
 
 ### past
 
