@@ -8,7 +8,23 @@ Our meeting theme is R&R: Research and Resources.
 ___
 # Schedule
 ### upcoming
+
+######  April 2017 
+
+-   5/17 Jeff Bowman (SIO-UCSD)
+
+######  May 2017 
+
+-   6/17 Amro Hamdoun (SIO-UCSD)
+
 ***
+
+### past
+
+***
+######  March 2017 
+   
+-   Application of machine learning to determine the cell type diversity of the human neocortex (Richard Scheuermann, JCVI) 
 
 ###### October 2016      
 
@@ -18,9 +34,6 @@ ___
 
 -   **Evolution based computational tools for drug discovery in Actinomycetes** Dr. Nadine Ziemert, University of Tuebingen
 
-### past
-
-***
 ###### September 2016      
 -   **Welcome, prospective on the 2016-17 year** (Jessica Blanton, Tessa Pierce)
 
