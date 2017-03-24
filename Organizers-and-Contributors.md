@@ -1,6 +1,6 @@
 ***
 #### Questions and comments?
-For the 2016/17 academic year, student organizers are [**Jessica Blanton**] (mailto:jmblanton@ucsd.edu), and [**Tessa Pierce**](mailto:tessa@ucsd.edu). Contact Jess about anything regarding group meetings or resources. 
+For the 2016/17 academic year, student organizers are **[Jessica Blanton](mailto:jmblanton@ucsd.edu)**, [**Tiago Leal**](mailto:tferreir@ucsd.edu), [**Lauren Mank**](mailto:lmanck@ucsd.edu) and [**Sara Rivera**](mailto:s6rivera@ucsd.edu). Contact Jess about anything regarding group meetings or resources. 
 
 Faculty organizers are [**Eric Allen**](eallen@ucsd.edu) and [**Lena Gerwick**](lgerwick@ucsd.edu).
 ***
