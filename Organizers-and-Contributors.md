@@ -12,3 +12,4 @@ Many thanks to the folk who have created content for this shared resource. Check
 - Jessica Blanton
 - Tessa Pierce
 - Raffaela Abbriano
+- Hao Ye
