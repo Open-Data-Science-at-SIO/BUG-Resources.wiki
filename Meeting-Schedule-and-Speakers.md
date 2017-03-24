@@ -24,7 +24,7 @@ ___
 ***
 ######  March 2017 
    
--   Application of machine learning to determine the cell type diversity of the human neocortex (Richard Scheuermann, JCVI) 
+-   **Application of machine learning to determine the cell type diversity of the human neocortex** (Richard Scheuermann, JCVI) 
 
 ###### October 2016      
 
