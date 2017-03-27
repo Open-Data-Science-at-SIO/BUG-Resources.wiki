@@ -7,6 +7,6 @@ For our April 11 meeting, 4 researchers all from SIO-UCSD presented their work i
 
 - *Genome and methylome of a diatom revealing genetic flexibility toward a high lipid phenotype* - Jesse Trawler 
 
-- *[Assembly, binning and scaffolding of genomes from (mini)metagenomes](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Leao_minimetagenome_041116.pdf)* - Tiago Leal
+- *[Assembly, binning and scaffolding of genomes from (mini)metagenomes](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Leao_minimetagenome_041116.pdf)* - Tiago Leao
 
 
