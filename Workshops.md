@@ -6,15 +6,16 @@ Email us if you have suggestions, and Check back often for details!
 ***
 *Upcoming:*
 
-   1. **Shotgun Metagenomic** with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) and [Harriet Alexander](https://halexand.github.io/), Oct 12-13 -- [Register Here](https://goo.gl/forms/D9jVidrq4n2eh29J3), and [Materials linked here!](https://2016-metagenomics-sio.readthedocs.io/en/latest/)
-
-   1. **Data Visualization**, Winter 2017 (Hao Ye, possibly in conjunction with SIO/UCSD R Users)
-
-   1. **Intro to Transcriptomics**, Spring 2017 (Tessa Pierce)
+   1. **Intro to Transcriptomics I**, Spring 2017 (Lisa Komorosky and John McCrow)
+   1. **Intro to Transcriptomics II**, Fall 2017 (Lisa Komorosky and John McCrow)
 
 ***
 
 *Past:*
+
+   1. **Shotgun Metagenomic** with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) and [Harriet Alexander](https://halexand.github.io/), Oct 12-13 -- [Register Here](https://goo.gl/forms/D9jVidrq4n2eh29J3), and [Materials linked here!](https://2016-metagenomics-sio.readthedocs.io/en/latest/)
+
+   1. **Data Visualization**, Winter 2017 (Hao Ye, possibly in conjunction with SIO/UCSD R Users)
 
    1. **[Software Carpentry (beginner computing)](https://ucsdlib.github.io/2016-09-19-UCSD-SIO/)**, Sep 20-21 2016
    1. **Qiime** (organized by Sarah Rivera), June 29 2016 -- [QIIME_Workflow](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Amplicon_062916_QIIME_Workflow.pdf), [Analysis_Principles](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Amplicon_062916_Analysis_Principles.pdf), [Advanced_Analysis](https://github.com/SIO-BUG/BUG-Resources/blob/master/presentations/Amplicon_062916_Advanced_Analysis.pdf)
