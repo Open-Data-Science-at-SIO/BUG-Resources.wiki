@@ -4,6 +4,7 @@
 
 ### Events
 - [[Meeting Schedule and Speakers]]
+- [[UCSD courses]]
 - [[Workshops]]
 - [[The BUG project]]
    - Meetup schedule
