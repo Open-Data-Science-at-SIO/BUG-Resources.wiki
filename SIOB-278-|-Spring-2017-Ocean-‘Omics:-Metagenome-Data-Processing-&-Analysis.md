@@ -1,4 +1,3 @@
-**SIOB 278 | Spring 2017 Ocean ‘Omics: Metagenome Data Processing & Analysis**
 
 Eric Allen and Jessica Blanton, SIO, Spring 2017
 
