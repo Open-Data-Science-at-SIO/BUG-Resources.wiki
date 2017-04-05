@@ -22,7 +22,7 @@ All slides and tutorials will be made available here as the course progresses
 
 Readings: 
 
-Ghurye JS, Cepeda-Espinoza V, Pop M. 2016. Metagenomic Assembly: Overview, Challenges and Applications. The Yale Journal of Biology and Medicine. 2016;89(3):353-362. 
+Ghurye JS, Cepeda-Espinoza V, Pop M. Metagenomic Assembly: Overview, Challenges and Applications. The Yale Journal of Biology and Medicine. 2016;89(3):353-362. 
 
 Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Molecular Biology. 2014;1096:183–201.
 
