@@ -13,7 +13,9 @@ All slides and tutorials will be made available here as the course progresses
 ---
 ### Week 1: Introduction to metagenomics, research questions, and experimental design
 
-[Course intro slides](https://docs.google.com/presentation/d/1KXkuCxcEIRil7w76Myz6fWKlQF5iHODzb80JQiv0ObY/edit?usp=sharing)
+[Course intro slides- JB](https://docs.google.com/presentation/d/1KXkuCxcEIRil7w76Myz6fWKlQF5iHODzb80JQiv0ObY/edit?usp=sharing)
 
-[Intro to GUM007 dataset slides](https://docs.google.com/presentation/d/10KKt5YH9irOrYXQQ5438IwmCdR3ywRChJaA9hUUBPHQ/edit?usp=sharing)
+[Metagenomics intro slides- EA](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/blob/master/presentations/Allen_Week1.040417.pdf)
+
+[Intro to GUM007 dataset slides- JB](https://docs.google.com/presentation/d/10KKt5YH9irOrYXQQ5438IwmCdR3ywRChJaA9hUUBPHQ/edit?usp=sharing)
 
