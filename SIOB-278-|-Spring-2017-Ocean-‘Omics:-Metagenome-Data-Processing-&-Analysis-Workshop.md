@@ -25,3 +25,8 @@ Ghurye JS, Cepeda-Espinoza V, Pop M. Metagenomic Assembly: Overview, Challenges 
 
 Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Molecular Biology. 2014;1096:183–201.
 
+---
+### Week 2, April 12: Data types, expectations, and quality control
+- [AWS Educate tutorial- JB](https://www.dropbox.com/s/jpomd5dwsxf2nes/AWS_Educate_tutorial_041217.pdf?dl=0)
+- [Explore and QC data- JB](https://www.dropbox.com/s/t56ojy6gv3j1wjg/WeekII_QC_your_data_tutorial_041217.pdf?dl=0)
+
