@@ -1,8 +1,10 @@
 ### **SPRING 2017**
-SIOB 287 | Ocean ‘Omics: Metagenome Data Processing & Analysis
+SIOB 287 | Ocean ‘Omics: Metagenome Data Processing & Analysis - Eric Allen and Jessica Blanton
 [Course materials](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics:-Metagenome-Data-Processing-&-Analysis-Workshop)
 
-BIMM 185 | Bioinformatics Lab (Advanced) 
+SIOB 242C | Marine Biotechnology III - Terry Gaasterland
+
+BIMM 185 | Bioinformatics Lab (Advanced) - Mikhail Raiko
 
 ### **WINTER 2017**
 
