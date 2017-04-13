@@ -15,11 +15,13 @@ All slides and tutorials will be made available here as the course progresses
 ---
 ### Week 1, April 4: Introduction to metagenomics, research questions, and experimental design
 
+**Slides:**
+
 - [Course intro slides- JB](https://docs.google.com/presentation/d/1KXkuCxcEIRil7w76Myz6fWKlQF5iHODzb80JQiv0ObY/edit?usp=sharing)
 - [Metagenomics methods intro slides- EA](https://www.dropbox.com/s/8i0xlc0sncupech/Intro_to_GUM007_dataset_slides.pdf?dl=0)
 - [Intro to GUM007 dataset slides- JB](https://www.dropbox.com/s/0l7okfp65q0cu1l/Course_intro_slides.pdf?dl=0)
 
-Readings: 
+**Readings:** 
 
 Ghurye JS, Cepeda-Espinoza V, Pop M. Metagenomic Assembly: Overview, Challenges and Applications. The Yale Journal of Biology and Medicine. 2016;89(3):353-362. 
 
@@ -27,19 +29,24 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 ---
 ### Week 2, April 12: Data types, expectations, and quality control
+
+**Slides:**
+
 - [Data QC slides](https://www.dropbox.com/s/pyfduk4389twc5q/WeekII_Data_QC_slides.pdf?dl=0)
-Updated tutorials
+
+**Updated tutorials:**
+
 - [AWS Educate tutorial- JB](https://www.dropbox.com/s/jpomd5dwsxf2nes/AWS_Educate_tutorial_041217.pdf?dl=0)
 - [Explore and QC data- JB](https://www.dropbox.com/s/t56ojy6gv3j1wjg/WeekII_QC_your_data_tutorial_041217.pdf?dl=0)
 
 ---
 ### Week 3, April 19: Assembly of metagenome sequence data
 
-Slides: TBA
+**Slides:** TBA
 
-Tutorials: TBA
+**Tutorials:** TBA
 
-Readings: 
+**Readings:** 
 
 Vollmers J, Wiegand S, Kaster A. Comparing and Evaluating Metagenome Assembly Tools from a Microbiologist’s Perspective - Not Only Size Matters! PLoS ONE 2017; 12(1): e0169662. 
 
