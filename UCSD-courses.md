@@ -8,3 +8,5 @@ BIMM 185 | Bioinformatics Lab (Advanced)
 
 ### **FALL 2016**
 
+CSE180 | Biology Meets Computing!
+[Course Website](https://sites.google.com/a/eng.ucsd.edu/cse180/)
