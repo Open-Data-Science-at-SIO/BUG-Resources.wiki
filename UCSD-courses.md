@@ -10,5 +10,5 @@ BIMM 185 | Bioinformatics Lab (Advanced) - Mikhail Raiko
 
 ### **FALL 2016**
 
-CSE180 | Biology Meets Computing!
+CSE180 | Biology Meets Computing! - Mikhail Raiko
 [Course Website](https://sites.google.com/a/eng.ucsd.edu/cse180/)
