@@ -32,3 +32,15 @@ Updated tutorials
 - [AWS Educate tutorial- JB](https://www.dropbox.com/s/jpomd5dwsxf2nes/AWS_Educate_tutorial_041217.pdf?dl=0)
 - [Explore and QC data- JB](https://www.dropbox.com/s/t56ojy6gv3j1wjg/WeekII_QC_your_data_tutorial_041217.pdf?dl=0)
 
+---
+### Week 3, April 12: Assembly of metagenome sequence data
+
+Slides: TBA
+
+Tutorials: TBA
+
+Readings: 
+
+Vollmers J, Wiegand S, Kaster A. Comparing and Evaluating Metagenome Assembly Tools from a Microbiologist’s Perspective - Not Only Size Matters! PLoS ONE 2017; 12(1): e0169662. 
+
+Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark of computational metagenomics software. bioRxiv preprint 2017; doi: https://doi.org/10.1101/099127.
