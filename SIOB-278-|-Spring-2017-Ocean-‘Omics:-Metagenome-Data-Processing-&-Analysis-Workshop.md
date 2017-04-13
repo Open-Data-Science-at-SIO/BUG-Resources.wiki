@@ -33,7 +33,7 @@ Updated tutorials
 - [Explore and QC data- JB](https://www.dropbox.com/s/t56ojy6gv3j1wjg/WeekII_QC_your_data_tutorial_041217.pdf?dl=0)
 
 ---
-### Week 3, April 12: Assembly of metagenome sequence data
+### Week 3, April 19: Assembly of metagenome sequence data
 
 Slides: TBA
 
