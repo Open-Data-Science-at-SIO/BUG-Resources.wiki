@@ -48,7 +48,9 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Slides:** TBA
 
-**Tutorials:** TBA
+**Tutorials:** 
+
+-[Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/lb1m2usgpkl13ow/WeekIII_Run_MEGAHIT_assembly_tutorial.pdf?dl=0)
 
 **Readings:** 
 
