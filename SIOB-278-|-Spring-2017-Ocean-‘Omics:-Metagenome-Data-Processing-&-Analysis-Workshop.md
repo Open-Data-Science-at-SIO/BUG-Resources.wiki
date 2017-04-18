@@ -38,7 +38,7 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 [UCSD Instructions for SIO2B](https://docs.google.com/document/d/1kuDwk_MyZ0BpgyHorPlUsfqvY3gl_wIJc34DgBFE6cI/edit)
 
-**Updated tutorials:**
+**Tutorials:**
 
 - [AWS Educate tutorial- JB](https://www.dropbox.com/s/9nyzny9fm1j05j5/AWS_Educate_tutorial_041517.pdf?dl=0)
 - [Explore and QC data- JB](https://www.dropbox.com/s/pbbyjivz9ojy3oc/WeekII_QC_your_data_tutorial_041517.pdf?dl=0)
@@ -50,7 +50,7 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Tutorials:** 
 
--[Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/lb1m2usgpkl13ow/WeekIII_Run_MEGAHIT_assembly_tutorial.pdf?dl=0)
+- [Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/lb1m2usgpkl13ow/WeekIII_Run_MEGAHIT_assembly_tutorial.pdf?dl=0)
 
 **Readings:** 
 
