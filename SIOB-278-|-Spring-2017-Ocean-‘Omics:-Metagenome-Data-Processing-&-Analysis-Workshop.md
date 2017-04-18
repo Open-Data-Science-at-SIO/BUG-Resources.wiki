@@ -51,7 +51,8 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 **Tutorials:** 
 
 - [Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/lb1m2usgpkl13ow/WeekIII_Run_MEGAHIT_assembly_tutorial_041717.pdf?dl=0)
-
+- [Week III Assembly evaluation- Length statistics](https://www.dropbox.com/s/8y7etl4e1wk878v/Week_III_Assembly_evaluation_length_statistics_tutorial_041817.pdf?dl=0)
+- [Week III Assembly evaluation - BLAST rRNA hits](https://www.dropbox.com/s/ywk47jpc6ozndyv/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial_418117.pdf?dl=0)
 **Readings:** 
 
 Vollmers J, Wiegand S, Kaster A. Comparing and Evaluating Metagenome Assembly Tools from a Microbiologist’s Perspective - Not Only Size Matters! PLoS ONE 2017; 12(1): e0169662. 
