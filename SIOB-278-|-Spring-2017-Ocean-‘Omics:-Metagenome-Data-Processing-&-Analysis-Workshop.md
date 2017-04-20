@@ -4,9 +4,9 @@ Eric Allen and Jessica Blanton, SIO, Spring 2017
 All slides and tutorials will be made available here as the course progresses
 
 [Week 1](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/_edit#week-1-april-4-introduction-to-metagenomics-research-questions-and-experimental-design)
-[Week 2](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/_edit#week-2-april-12-data-types-expectations-and-quality-control)
-[Week 3](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/_edit#week-3-april-19-assembly-of-metagenome-sequence-data)
-
+ | [Week 2](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/_edit#week-2-april-12-data-types-expectations-and-quality-control)
+ | [Week 3](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/_edit#week-3-april-19-assembly-of-metagenome-sequence-data)
+ | [Week 4](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/_edit#week-4-april-26-check-point-1--research-questions-discussion-and-papers)
 ---
 
 **Course Prospectus:** The field of metagenomics is a rapidly evolving discipline driven by advances in DNA sequencing technologies and computational biology. Metagenomic approaches have been applied to diverse marine microbial habitats ranging from seawater and sediment samples to the microbiomes associated with marine animals. Ultimately, these methods are applied to reveal the taxonomic and metabolic diversity of environmental microorganisms. This seminar course will provide a hands-on workshop environment to introduce methods and concepts involved in the de novo processing of metagenomic sequence data. At the end of this course, you should be able to:
