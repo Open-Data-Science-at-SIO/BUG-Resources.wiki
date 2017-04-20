@@ -51,8 +51,8 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 **Tutorials:** 
 
 - [Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/lb1m2usgpkl13ow/WeekIII_Run_MEGAHIT_assembly_tutorial_041717.pdf?dl=0)
-- [Assembly evaluation- Length statistics](https://www.dropbox.com/s/8y7etl4e1wk878v/Week_III_Assembly_evaluation_length_statistics_tutorial_041817.pdf?dl=0)
-- [Assembly evaluation - BLAST rRNA hits](https://www.dropbox.com/s/ywk47jpc6ozndyv/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial_418117.pdf?dl=0)
+- [Assembly evaluation- Length statistics](https://www.dropbox.com/s/lm5x9le854abg8k/Week_III_Assembly_evaluation_length_statistics_tutorial_v2.html?dl=0)
+- [Assembly evaluation - BLAST rRNA hits](https://www.dropbox.com/s/b8n3o4oi3q8cent/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial_v2.html?dl=0)
 
 **Readings:** 
 
