@@ -40,8 +40,8 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Tutorials:**
 
-- [AWS Educate tutorial- JB](https://www.dropbox.com/s/9nyzny9fm1j05j5/AWS_Educate_tutorial_041517.pdf?dl=0)
-- [Explore and QC data- JB](https://www.dropbox.com/s/pbbyjivz9ojy3oc/WeekII_QC_your_data_tutorial_041517.pdf?dl=0)
+- [AWS Educate tutorial- JB](https://www.dropbox.com/s/u2i58dk1sm3739o/AWS_Educate_tutorial_v2.html?dl=0)
+- [Explore and QC data- JB](https://www.dropbox.com/s/oupoj7m4qjmvy43/WeekII_QC_your_data_tutorial_v2.html?dl=0)
 
 ---
 ### Week 3, April 19: Assembly of metagenome sequence data
@@ -50,7 +50,7 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Tutorials:** 
 
-- [Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/lb1m2usgpkl13ow/WeekIII_Run_MEGAHIT_assembly_tutorial_041717.pdf?dl=0)
+- [Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/5iuc62c4xvmaahp/WeekIII_Run_MEGAHIT_assembly_tutorial_v1.html?dl=0)
 - [Assembly evaluation- Length statistics](https://www.dropbox.com/s/lm5x9le854abg8k/Week_III_Assembly_evaluation_length_statistics_tutorial_v2.html?dl=0)
 - [Assembly evaluation - BLAST rRNA hits](https://www.dropbox.com/s/b8n3o4oi3q8cent/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial_v2.html?dl=0)
 
