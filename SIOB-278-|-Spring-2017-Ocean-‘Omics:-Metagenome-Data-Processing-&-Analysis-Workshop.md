@@ -3,6 +3,10 @@ Eric Allen and Jessica Blanton, SIO, Spring 2017
 
 All slides and tutorials will be made available here as the course progresses
 
+[Week 1](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/_edit#week-1-april-4-introduction-to-metagenomics-research-questions-and-experimental-design)
+[Week 2](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/_edit#week-2-april-12-data-types-expectations-and-quality-control)
+[Week 3](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/_edit#week-3-april-19-assembly-of-metagenome-sequence-data)
+
 ---
 
 **Course Prospectus:** The field of metagenomics is a rapidly evolving discipline driven by advances in DNA sequencing technologies and computational biology. Metagenomic approaches have been applied to diverse marine microbial habitats ranging from seawater and sediment samples to the microbiomes associated with marine animals. Ultimately, these methods are applied to reveal the taxonomic and metabolic diversity of environmental microorganisms. This seminar course will provide a hands-on workshop environment to introduce methods and concepts involved in the de novo processing of metagenomic sequence data. At the end of this course, you should be able to:
@@ -59,3 +63,12 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 Vollmers J, Wiegand S, Kaster A. Comparing and Evaluating Metagenome Assembly Tools from a Microbiologist’s Perspective - Not Only Size Matters! PLoS ONE 2017; 12(1): e0169662. 
 
 Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark of computational metagenomics software. bioRxiv preprint 2017; doi: https://doi.org/10.1101/099127.
+
+### Week 4, April 26: Check point 1- Research questions, discussion and papers
+
+**To be reviewed**
+- Independent dataset fastqc outputs before/after trimming
+- Assembly, Assembly evaluations (2x) tutorials results
+- Individual concept maps - *Draft 1*
+
+
