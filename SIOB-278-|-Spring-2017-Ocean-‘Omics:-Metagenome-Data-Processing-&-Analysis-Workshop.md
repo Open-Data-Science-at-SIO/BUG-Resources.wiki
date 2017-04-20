@@ -69,6 +69,6 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 **To be reviewed**
 - Independent dataset fastqc outputs before/after trimming
 - Assembly, Assembly evaluations (2x) tutorials results
-- Individual concept maps - *Draft 1*
+- Individual concept maps for class feedback - *Draft 1*
 
 
