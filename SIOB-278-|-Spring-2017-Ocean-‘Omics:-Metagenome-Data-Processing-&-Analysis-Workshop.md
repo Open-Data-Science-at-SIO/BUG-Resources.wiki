@@ -45,7 +45,7 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Tutorials:**
 
-- [AWS Educate tutorial- JB](https://www.dropbox.com/s/u2i58dk1sm3739o/AWS_Educate_tutorial_v2.html?dl=0)
+- [AWS Educate tutorial- JB](https://www.dropbox.com/s/u2i58dk1sm3739o/AWS_Educate_tutorial_v2.html)
 - [Explore and QC data- JB](https://www.dropbox.com/s/oupoj7m4qjmvy43/WeekII_QC_your_data_tutorial_v2.html?dl=0)
 
 ---
