@@ -23,8 +23,8 @@ All slides and tutorials will be made available here as the course progresses
 **Slides:**
 
 - [Course intro slides- JB](https://docs.google.com/presentation/d/1KXkuCxcEIRil7w76Myz6fWKlQF5iHODzb80JQiv0ObY/edit?usp=sharing)
-- [Metagenomics methods intro slides- EA](https://www.dropbox.com/s/8i0xlc0sncupech/Intro_to_GUM007_dataset_slides.pdf?dl=0)
-- [Intro to GUM007 dataset slides- JB](https://www.dropbox.com/s/0l7okfp65q0cu1l/Course_intro_slides.pdf?dl=0)
+- [Metagenomics methods intro slides- EA](https://www.dropbox.com/s/8i0xlc0sncupech/Intro_to_GUM007_dataset_slides.pdf)
+- [Intro to GUM007 dataset slides- JB](https://www.dropbox.com/s/0l7okfp65q0cu1l/Course_intro_slides.pdf)
 
 **Readings:** 
 
@@ -37,7 +37,7 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Slides:**
 
-- [Data QC slides](https://www.dropbox.com/s/pyfduk4389twc5q/WeekII_Data_QC_slides.pdf?dl=0)
+- [Data QC slides](https://www.dropbox.com/s/pyfduk4389twc5q/WeekII_Data_QC_slides.pdf)
 
 **AWS_educate_info:**
 
@@ -46,7 +46,7 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 **Tutorials:**
 
 - [AWS Educate tutorial- JB](https://www.dropbox.com/s/u2i58dk1sm3739o/AWS_Educate_tutorial_v2.html)
-- [Explore and QC data- JB](https://www.dropbox.com/s/oupoj7m4qjmvy43/WeekII_QC_your_data_tutorial_v2.html?dl=0)
+- [Explore and QC data- JB](https://www.dropbox.com/s/oupoj7m4qjmvy43/WeekII_QC_your_data_tutorial_v2.html)
 
 ---
 ### Week 3, April 19: Assembly of metagenome sequence data
@@ -55,9 +55,9 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Tutorials:** 
 
-- [Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/5iuc62c4xvmaahp/WeekIII_Run_MEGAHIT_assembly_tutorial_v1.html?dl=0)
-- [Assembly evaluation- Length statistics](https://www.dropbox.com/s/lm5x9le854abg8k/Week_III_Assembly_evaluation_length_statistics_tutorial_v2.html?dl=0)
-- [Assembly evaluation - BLAST rRNA hits](https://www.dropbox.com/s/pfhcb1i8s7ltnot/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial_v4.html?dl=0)
+- [Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/5iuc62c4xvmaahp/WeekIII_Run_MEGAHIT_assembly_tutorial_v1.html)
+- [Assembly evaluation- Length statistics](https://www.dropbox.com/s/lm5x9le854abg8k/Week_III_Assembly_evaluation_length_statistics_tutorial_v2.html)
+- [Assembly evaluation - BLAST rRNA hits](https://www.dropbox.com/s/pfhcb1i8s7ltnot/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial_v4.html)
 
 **Readings:** 
 
