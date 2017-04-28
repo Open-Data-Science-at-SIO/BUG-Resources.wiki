@@ -79,7 +79,7 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 ### Week 5, May 3: gene prediction and functional annotation of assembled contigs & scaffolds
 **Slides:** TBA
 
-**Tutorials**
+**Tutorials:**
 - [Gene prediction and annotation](https://www.dropbox.com/s/uw1651r2r27p89m/WeekV_%20Annotating_genes_with_Prokka_tutorial_v1.html)
 
 **Readings:** 
