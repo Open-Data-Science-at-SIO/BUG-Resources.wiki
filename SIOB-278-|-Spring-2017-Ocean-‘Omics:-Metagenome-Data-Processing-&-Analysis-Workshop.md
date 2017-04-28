@@ -72,7 +72,7 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 - Assembly, Assembly evaluations (2x) tutorials results
 - Individual concept maps for class feedback - *Draft 1*
 
-### Week 4, April 26: Check point 1- Research questions, discussion and papers
+### Week 5, May 3: ne prediction and functional annotation of assembled contigs/scaffolds
 
 **Readings:** 
 Schnoes, Alexandra M., et al. "Annotation error in public databases: misannotation of molecular function in enzyme superfamilies." PLoS Comput Biol 5.12 (2009): e1000605.
