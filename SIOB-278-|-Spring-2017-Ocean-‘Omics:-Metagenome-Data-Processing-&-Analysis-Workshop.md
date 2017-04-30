@@ -23,8 +23,8 @@ All slides and tutorials will be made available here as the course progresses
 **Slides:**
 
 - [Course intro slides- JB](https://docs.google.com/presentation/d/1KXkuCxcEIRil7w76Myz6fWKlQF5iHODzb80JQiv0ObY/edit?usp=sharing)
-- [Metagenomics methods intro slides- EA](https://www.dropbox.com/s/8i0xlc0sncupech/Intro_to_GUM007_dataset_slides.pdf)
-- [Intro to GUM007 dataset slides- JB](https://www.dropbox.com/s/0l7okfp65q0cu1l/Course_intro_slides.pdf)
+- [Metagenomics methods intro slides- EA](https://www.dropbox.com/s/0l7okfp65q0cu1l/Course_intro_slides.pdf)
+- [Intro to GUM007 dataset slides- JB](https://www.dropbox.com/s/8i0xlc0sncupech/Intro_to_GUM007_dataset_slides.pdf)
 
 **Readings:** 
 
