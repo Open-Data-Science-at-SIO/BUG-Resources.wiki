@@ -83,5 +83,5 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 - [Gene prediction and annotation](https://www.dropbox.com/s/uw1651r2r27p89m/WeekV_%20Annotating_genes_with_Prokka_tutorial_v1.html)
 
 **Readings:** 
-Schnoes, Alexandra M., et al. "Annotation error in public databases: misannotation of molecular function in enzyme superfamilies." PLoS Comput Biol 5.12 (2009): e1000605.
 
+Schnoes, Alexandra M., et al. "Annotation error in public databases: misannotation of molecular function in enzyme superfamilies." PLoS Comput Biol 5.12 (2009): e1000605.
