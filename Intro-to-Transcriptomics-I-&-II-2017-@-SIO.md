@@ -9,3 +9,4 @@
 with Tessa Pierce - July 17-21, 2017
 
 - **Intro to Transcriptomics PART II** Hands-on Workshop with John McCrow, Tessa Pierce, Lisa Komoroske - Fall 2017, TBD
+[RSVP HERE](https://docs.google.com/forms/d/e/1FAIpQLSev7Jna5dCWGnjXvHAiHzxe9bDfrGN1R41cgBli4LrNGf7goQ/viewform?usp=sf_link)
