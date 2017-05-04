@@ -37,7 +37,7 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Slides:**
 
-- [Data QC slides](https://www.dropbox.com/s/pyfduk4389twc5q/WeekII_Data_QC_slides.pdf)
+- [Data QC slides -JB](https://www.dropbox.com/s/pyfduk4389twc5q/WeekII_Data_QC_slides.pdf)
 
 **AWS_educate_info:**
 
@@ -69,7 +69,7 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 
 **Slides:**
 
-- [Project checkin, assembly eval slides](https://www.dropbox.com/s/zpg55phplmq0wt3/Week4_checkin_assembly_assessment_slides.pdf)
+- [Project checkin, assembly eval slides - JB EA](https://www.dropbox.com/s/zpg55phplmq0wt3/Week4_checkin_assembly_assessment_slides.pdf)
 
 **Review in class**
 - Independent dataset fastqc outputs before/after trimming
@@ -77,7 +77,8 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 - Individual concept maps for class feedback - *Draft 1*
 
 ### Week 5, May 3: gene prediction and functional annotation of assembled contigs & scaffolds
-**Slides:** TBA
+**Slides:** [Gene prediction and annotation- EA]
+(https://www.dropbox.com/s/97zvlf3dtmbvufx/Wk5_GenePrediction_Annotation_Intro_EA_slides.pdf)
 
 **Tutorials:**
 - [Gene prediction and annotation](https://www.dropbox.com/s/u3r1lcuwdigi88g/WeekV_%20Annotating_genes_with_Prokka_tutorial_v4.html) *updated with rRNA option*
