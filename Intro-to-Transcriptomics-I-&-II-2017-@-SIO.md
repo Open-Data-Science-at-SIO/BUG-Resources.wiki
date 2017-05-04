@@ -3,7 +3,7 @@
 - Slides 
 - Discussion Notes
 
-## Related future events:
+#### Related future events:
 
 [**DIBSI Transcriptomics 1 wk workshop @ UC Davis**](http://ivory.idyll.org/dibsi/workshops.html#non-model-rnaseq-bring-your-own-data)
 with Tessa Pierce - July 17-21, 2017
