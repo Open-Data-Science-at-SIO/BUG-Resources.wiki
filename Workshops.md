@@ -6,13 +6,23 @@ Email us if you have suggestions, and Check back often for details!
 ***
 *Upcoming:*
 
-   1. **Intro to Transcriptomics II**, Fall 2017 (Lisa Komorosky and John McCrow)
+   1. [**Intro to Transcriptomics II**](Intro to Transcriptomics I & II 2017 @ SIO), Fall 2017 (Lisa Komoroske and John McCrow)
+   1. (@ UC DAVIS) [**Data Intensive Biology Summer Institute 1 week workshops**](http://ivory.idyll.org/dibsi/index.html)- topics include:
+    - Genome Wide Association Study Workshop
+    - Undergraduate Curriculum Hackathon
+    - Introduction to Python
+    - Reproducible research with R/Data Hackathon
+    - Cloud Training Materials Development
+    - Introduction to Transposon Insertion Sequencing Analysis (TNSeq/INSeq)
+    - Environmental Metagenomics
+    - Non-model RNAseq, bring your own data
+    - Introduction to R
 
 ***
 
 *Past:*
 
-   1. **Intro to Transcriptomics I**, Spring 2017 (Lisa Komorosky and John McCrow)
+   1. **Intro to Transcriptomics I**, Spring 2017 (Lisa Komoroske and John McCrow)
 
    1. **Shotgun Metagenomic** with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) and [Harriet Alexander](https://halexand.github.io/), Oct 12-13 -- [Register Here](https://goo.gl/forms/D9jVidrq4n2eh29J3), and [Materials linked here!](https://2016-metagenomics-sio.readthedocs.io/en/latest/)
 
