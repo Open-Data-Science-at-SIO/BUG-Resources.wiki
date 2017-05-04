@@ -6,12 +6,13 @@ Email us if you have suggestions, and Check back often for details!
 ***
 *Upcoming:*
 
-   1. **Intro to Transcriptomics I**, Spring 2017 (Lisa Komorosky and John McCrow)
    1. **Intro to Transcriptomics II**, Fall 2017 (Lisa Komorosky and John McCrow)
 
 ***
 
 *Past:*
+
+   1. **Intro to Transcriptomics I**, Spring 2017 (Lisa Komorosky and John McCrow)
 
    1. **Shotgun Metagenomic** with [C. Titus Brown](http://ivory.idyll.org/lab/index.html) and [Harriet Alexander](https://halexand.github.io/), Oct 12-13 -- [Register Here](https://goo.gl/forms/D9jVidrq4n2eh29J3), and [Materials linked here!](https://2016-metagenomics-sio.readthedocs.io/en/latest/)
 
