@@ -1,6 +1,6 @@
-**Intro to Transcriptomics PART I**: A presentation and discussion lead by John McCrow with Lisa Komoroske. May 4, 2017
+**Intro to Transcriptomics PART I**: A presentation and discussion lead by [John McCrow](http://www.jcvi.org/cms/about/bios/jmccrow/) with [Lisa Komoroske](https://lmkomoroske.com/about/). May 4, 2017
 
-- [Slides] 
+- [Slides](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/blob/master/presentations/McCrow_transcriptomics_20170504.pdf)
 - [Discussion Notes](https://docs.google.com/document/d/1_zHRNabkebl3kvr5UK9qtvUiNykhh0WZA44oeVcIf78/edit?usp=sharing)
 
 ### Related future events:
