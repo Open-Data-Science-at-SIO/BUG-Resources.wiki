@@ -1,4 +1,4 @@
-**Intro to Transcriptomics PART I**: A Presentation and discussion lead by John McCrow with Lisa Komoroske. May 4, 2017
+**Intro to Transcriptomics PART I**: A presentation and discussion lead by John McCrow with Lisa Komoroske. May 4, 2017
 
 - Slides 
 - Discussion Notes
