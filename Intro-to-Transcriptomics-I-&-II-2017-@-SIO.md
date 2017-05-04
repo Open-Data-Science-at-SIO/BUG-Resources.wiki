@@ -5,7 +5,7 @@ May 4, 2017
 - Slides 
 - Discussion Notes
 
-## Future Events:
+## Related future events:
 
 [DIBSI Transcriptomics 1 wk workshop](http://ivory.idyll.org/dibsi/workshops.html#non-model-rnaseq-bring-your-own-data)
 with Tessa Pierce - July 17-21, 2017
