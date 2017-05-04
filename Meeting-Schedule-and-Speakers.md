@@ -9,9 +9,6 @@ ___
 # Schedule
 ### upcoming
 
-######  April 2017 
-
--   5/17 Jeff Bowman (SIO-UCSD)
 
 ######  May 2017 
 
@@ -22,6 +19,10 @@ ___
 ### past
 
 ***
+######  April 2017 
+
+-   **free community structure, metabolic inference, and meta-’omic analysis with paprica** 5/17 Jeff Bowman (SIO-UCSD) [slides here!](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/blob/master/presentations/bowman_SIO_BUG.pdf)
+
 ######  March 2017 
    
 -   **Application of machine learning to determine the cell type diversity of the human neocortex** (Richard Scheuermann, JCVI) 
