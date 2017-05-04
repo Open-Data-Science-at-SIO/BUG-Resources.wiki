@@ -21,7 +21,7 @@ ___
 ***
 ######  April 2017 
 
--   **free community structure, metabolic inference, and meta-’omic analysis with paprica** 5/17 Jeff Bowman (SIO-UCSD) [slides here!](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/blob/master/presentations/bowman_SIO_BUG.pdf)
+-   **Free community structure, metabolic inference, and meta-’omic analysis with paprica** 5/17 Jeff Bowman (SIO-UCSD) [slides here!](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/blob/master/presentations/bowman_SIO_BUG.pdf)
 
 ######  March 2017 
    
