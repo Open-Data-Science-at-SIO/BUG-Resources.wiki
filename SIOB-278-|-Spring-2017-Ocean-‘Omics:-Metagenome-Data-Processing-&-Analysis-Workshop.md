@@ -84,4 +84,16 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 
 **Readings:** 
 
-Schnoes, Alexandra M., et al. "Annotation error in public databases: misannotation of molecular function in enzyme superfamilies." PLoS Comput Biol 5.12 (2009): e1000605.
+Schnoes AM, et al. Annotation error in public databases: misannotation of molecular function in enzyme superfamilies. PLoS Comput Biol 5.12 (2009): e1000605.
+
+### Week 6, May 10: Binning of assembled sequences I: DNA compositional metrics
+
+**Slides:** 
+TBA
+
+**Tutorials:**
+TBA
+
+**Readings:** 
+
+Sangwan N, Xia F, Gilbert JA. Recovering complete and draft population genomes from metagenome datasets. Microbiome 2016 4:8. [DOI: 10.1186/s40168-016-0154-5](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0154-5)
