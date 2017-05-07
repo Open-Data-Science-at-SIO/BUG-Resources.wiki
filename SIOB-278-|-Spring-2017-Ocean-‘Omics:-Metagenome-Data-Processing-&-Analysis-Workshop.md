@@ -81,6 +81,7 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 
 **Tutorials:**
 - [Gene prediction and annotation](https://www.dropbox.com/s/u3r1lcuwdigi88g/WeekV_%20Annotating_genes_with_Prokka_tutorial_v4.html) *updated with rRNA option*
+- [WeekV Exploring annotations with Artemis](https://www.dropbox.com/s/zh0fql2rxiy53ya/WeekV_Exploring_annotations_with_Artemis_v1.html)
 
 **Readings:** 
 
