@@ -95,6 +95,7 @@ TBA
 
 - [Week VIa Mapping reads back to the assembly](https://www.dropbox.com/s/01y7flbbyj4tdbd/WeekVIa_Mapping_reads_back_to_the_assembly_v1.html) <-- make sure to do this one first!
 - [Week VIb Simple binning with GC vs Coverage](https://www.dropbox.com/s/irf36mley7ruy16/WeekVIb_Simple_binning_with_GCvsCoverage_v1.html)
+
 **Readings:** 
 
 Sangwan N, Xia F, Gilbert JA. Recovering complete and draft population genomes from metagenome datasets. Microbiome 2016 4:8. [DOI: 10.1186/s40168-016-0154-5](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0154-5)
