@@ -95,7 +95,7 @@ TBA
 **Tutorials:**
 
 - [Week VIa Mapping reads back to the assembly](https://www.dropbox.com/s/01y7flbbyj4tdbd/WeekVIa_Mapping_reads_back_to_the_assembly_v1.html) <-- make sure to do this one first!
-- [Week VIb Simple binning with GC vs Coverage](https://www.dropbox.com/s/irf36mley7ruy16/WeekVIb_Simple_binning_with_GCvsCoverage_v1.html)
+- [Week VIb Simple binning with GC vs Coverage](https://www.dropbox.com/s/l9r4slddqvo98p6/WeekVIb_Simple_binning_with_GCvsCoverage_v2.html)
 
 **Readings:** 
 
