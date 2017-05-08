@@ -81,7 +81,7 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 
 **Tutorials:**
 - [Gene prediction and annotation](https://www.dropbox.com/s/u3r1lcuwdigi88g/WeekV_%20Annotating_genes_with_Prokka_tutorial_v4.html) *updated with rRNA option*
-- [WeekV Exploring annotations with Artemis](https://www.dropbox.com/s/zh0fql2rxiy53ya/WeekV_Exploring_annotations_with_Artemis_v1.html)
+- [Exploring annotations with Artemis](https://www.dropbox.com/s/zh0fql2rxiy53ya/WeekV_Exploring_annotations_with_Artemis_v1.html)
 
 **Readings:** 
 
@@ -94,8 +94,9 @@ TBA
 
 **Tutorials:**
 
-- [Week VIa Mapping reads back to the assembly](https://www.dropbox.com/s/01y7flbbyj4tdbd/WeekVIa_Mapping_reads_back_to_the_assembly_v1.html) <-- make sure to do this one first!
-- [Week VIb Simple binning with GC vs Coverage](https://www.dropbox.com/s/l9r4slddqvo98p6/WeekVIb_Simple_binning_with_GCvsCoverage_v2.html)
+- [a. Mapping reads back to the assembly](https://www.dropbox.com/s/01y7flbbyj4tdbd/WeekVIa_Mapping_reads_back_to_the_assembly_v1.html) <-- do this one first!
+- [b. Simple binning with GC vs Coverage](https://www.dropbox.com/s/l9r4slddqvo98p6/WeekVIb_Simple_binning_with_GCvsCoverage_v2.html) <-- do this one second!
+- [c. using published binning programs](https://www.dropbox.com/s/dks3xqh8x07vgq9/WeekVIc_using_published_binning_programs_v1.html?dl=0) <-- we'll do this together in class!
 
 **Readings:** 
 
