@@ -96,7 +96,7 @@ TBA
 
 - [a. Mapping reads back to the assembly](https://www.dropbox.com/s/01y7flbbyj4tdbd/WeekVIa_Mapping_reads_back_to_the_assembly_v1.html) <-- do this one first!
 - [b. Simple binning with GC vs Coverage](https://www.dropbox.com/s/dhwc48zckgyopg1/WeekVIb_Simple_binning_with_GCvsCoverage_v3.html) <-- do this one second!
-- [c. using published binning programs](https://www.dropbox.com/s/dks3xqh8x07vgq9/WeekVIc_using_published_binning_programs_v1.html?dl=0) <-- we'll do this together in class!
+- [c. Binning with MetaBAT](https://www.dropbox.com/s/j93esz3fxbvzq4p/WeekVIc_binning_with_MetaBAT_v1.html) <-- we'll do this together in class!
 
 **Readings:** 
 
