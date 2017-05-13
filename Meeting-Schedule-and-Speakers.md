@@ -8,15 +8,14 @@ Our meeting theme is R&R: Research and Resources.
 ___
 # Schedule
 ### upcoming
-
-
-######  May 2017 
-
--   6/17 Amro Hamdoun (SIO-UCSD)
-
+Check back in September for the Fall
 ***
 
 ### past
+
+######  May 2017 
+
+-   6/17 Amro Hamdoun (SIO-UCSD) [Amro's Notes on presenting here!](BUG-Resources/presentations/Hamdoun_presentation_notes_050817.pdf)
 
 ***
 ######  April 2017 
