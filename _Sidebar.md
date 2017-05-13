@@ -19,7 +19,7 @@
 
 # Resource Topics
 
-### [CLICK HERE FOR FULL LIST](Full directory)
+### [CLICK HERE FOR FULL LIST](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/Full-directory)
 ###### Assembly/Mapping
 ###### Population genetics
 ###### Phylogenetics
