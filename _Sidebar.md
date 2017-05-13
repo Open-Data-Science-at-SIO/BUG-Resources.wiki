@@ -31,7 +31,7 @@
 ###### Computing tools & techniques
    - Markdown documents
    - Digital notebooks - jupyter (ipython)
-   - [Languages: coding basics](coding basics)
+   - [Languages: coding basics](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/Coding-Basics)
    - General computing
    - Data management
    - Bioinformatics wrapper pkgs
