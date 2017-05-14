@@ -107,4 +107,4 @@ TBA
 
 **Tutorials:**
 
-- [Binning II- Phylogenetic associations](https://www.dropbox.com/s/foly3fuik5nzho1/WeekVII_Binning_II_Phylogenetic_associations_v1.html) 
+- [Binning with phylogenetic associations](https://www.dropbox.com/s/foly3fuik5nzho1/WeekVII_Binning_II_Phylogenetic_associations_v1.html) 
