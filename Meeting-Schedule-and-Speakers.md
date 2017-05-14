@@ -15,7 +15,7 @@ Check back in September for our 2017-18 speaker list!
 
 ######  May 2017 
 
--  **How to present your research** (Amro Hamdoun, SIO-UCSD) [Amro's Notes on presenting here!](BUG-Resources/presentations/Hamdoun_presentation_notes_050817.pdf)
+-  **How to present your research** (Amro Hamdoun, SIO-UCSD) [Amro's Notes on presenting here!](BUG-Resources/blob/master/presentations/Hamdoun_presentation_notes_050817.pdf)
 
 ######  April 2017 
 -   **Intro to Transcriptomics I** (John McCrow, JCVI; Lisa Komoroske, NOAA)
