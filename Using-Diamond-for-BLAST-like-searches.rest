@@ -1,9 +1,9 @@
 November 2015 Meeting: Diamond for BLAST like searches
 --------------------------
 
-At the November SIO-BUG meeting, Sheila Podell presented a piece of software, `Diamond <http://github.com/bbuchfink/diamond>`__, that performs BLAST-like searches on protein databases (i.e. blastx, blastp, no blastn). 
+At the November SIO-BUG meeting, Sheila Podell presented a piece of software, `DIAMOND <http://github.com/bbuchfink/diamond>`__, that performs BLAST-like searches on protein databases (i.e. blastx, blastp, no blastn). 
 
-Diamond is significantly faster than BLAST+ on large datasets and when mapping to large databases (e.g. NR, uniref90, etc). The `paper <http://dx.doi.org/10.1038/nmeth.3176>`__ (+ Sheila's testing) suggests it's comparable to blast+ in terms of accuracy and sensitivity.
+DIAMOND is significantly faster than BLAST+ on large datasets and when mapping to large databases (e.g. NR, uniref90, etc). The `paper <http://dx.doi.org/10.1038/nmeth.3176>`__ (+ Sheila's testing) suggests it's comparable to blast+ in terms of accuracy and sensitivity.
 
 Presentation
 ----------------
@@ -11,9 +11,9 @@ For a discussion of the diamond algorithm & when to use diamond, see the pdf fro
 
 Tutorial
 ---------------
-For our tutorial on BLASTing with diamond, go `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/diamond_blast.rst>`__.
+For our tutorial on BLASTing with DIAMOND, go `here <https://github.com/SIO-BUG/BUG-Resources/blob/master/tutorials/diamond_blast.rst>`__.
 
 Links
 -----------
-- `Diamond website <http://github.com/bbuchfink/diamond>`__
+- `DIAMOND website <http://github.com/bbuchfink/diamond>`__
 - `Nature Methods paper <http://dx.doi.org/10.1038/nmeth.3176>`__
