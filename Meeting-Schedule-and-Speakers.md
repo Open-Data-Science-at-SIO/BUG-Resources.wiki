@@ -1,26 +1,26 @@
 
 ___
 # BUG Meetings
-Every first or secon Monday of the month, 12:30-1:30pm at Hubbs Hall 4500 [(map)](https://goo.gl/maps/6w2v2xMUXu62)
+Every first or second Monday of the month, 12:30-1:30pm at Hubbs Hall 4500 [(map)](https://goo.gl/maps/6w2v2xMUXu62)
 Our meeting theme is R&R: Research and Resources.
 
 *If you have a topic that you are particularly interested in learning more about, or think might lend itself to useful group discussion, [let us know](Organizers and Contributors)! We are always looking for suggestions of community members and visitors who can speak to the group on various useful topics.* 
 ___
 # Schedule
 ### upcoming
-Check back in September for the Fall
+Check back in September for our 2017-18 speaker list!
 ***
 
 ### past
 
 ######  May 2017 
 
--   6/17 Amro Hamdoun (SIO-UCSD) [Amro's Notes on presenting here!](BUG-Resources/presentations/Hamdoun_presentation_notes_050817.pdf)
+-  **How to present your research** (Amro Hamdoun, SIO-UCSD) [Amro's Notes on presenting here!](BUG-Resources/presentations/Hamdoun_presentation_notes_050817.pdf)
 
-***
 ######  April 2017 
--   **Intro to Transcriptomics I**
--   **Free community structure, metabolic inference, and meta-’omic analysis with paprica** 5/17 Jeff Bowman (SIO-UCSD) [slides here!](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/blob/master/presentations/bowman_SIO_BUG.pdf)
+-   **Intro to Transcriptomics I** (John McCrow, JCVI; Lisa Komoroske, NOAA)
+
+-   **Free community structure, metabolic inference, and meta-’omic analysis with paprica** Jeff Bowman (SIO-UCSD) [slides here!](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/blob/master/presentations/bowman_SIO_BUG.pdf)
 
 ######  March 2017 
    
