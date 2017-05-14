@@ -89,9 +89,6 @@ Schnoes AM, et al. Annotation error in public databases: misannotation of molecu
 
 ### Week 6, May 10: Binning of assembled sequences I: DNA compositional metrics
 
-**Slides:** 
-TBA
-
 **Tutorials:**
 
 - [a. Mapping reads back to the assembly](https://www.dropbox.com/s/01y7flbbyj4tdbd/WeekVIa_Mapping_reads_back_to_the_assembly_v1.html) <-- do this one first!
@@ -101,3 +98,13 @@ TBA
 **Readings:** 
 
 Sangwan N, Xia F, Gilbert JA. Recovering complete and draft population genomes from metagenome datasets. Microbiome 2016 4:8. [DOI: 10.1186/s40168-016-0154-5](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-016-0154-5)
+
+
+### Week 7, May 17: Binning of assembled sequences II: phylogenetic assignments
+
+**Slides:** 
+TBA
+
+**Tutorials:**
+
+- [Binning II- Phylogenetic associations](https://www.dropbox.com/s/foly3fuik5nzho1/WeekVII_Binning_II_Phylogenetic_associations_v1.html) 
