@@ -103,7 +103,7 @@ Sangwan N, Xia F, Gilbert JA. Recovering complete and draft population genomes f
 ### Week 7, May 17: Binning of assembled sequences II: phylogenetic assignments
 
 **Slides:** 
-TBA
+ [Binning of assembled sequences II: phylogenetic assignment](https://www.dropbox.com/s/bmjdbo5f0vy2hiw/Week_VII_BinningII_phylogenetic_assignments.pdf)
 
 **Tutorials:**
 
