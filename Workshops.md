@@ -5,7 +5,7 @@ Email us if you have suggestions, and Check back often for details!
 
 ***
 #### *Upcoming:*
-   1. [**Intro to Transcriptomics II**](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/Intro-to-Transcriptomics-I-&-II-2017-@-SIO), Fall 2017 (Lisa Komoroske and John McCrow) 
+   1. [**Intro to Transcriptomics II**](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/Intro-to-Transcriptomics-I-&-II-2017-@-SIO), Fall 2017 (Tess Pierce, Lisa Komoroske and John McCrow) 
    1. (@ UC DAVIS) [**Data Intensive Biology Summer Institute 1 week workshops**](http://ivory.idyll.org/dibsi/index.html)- topics include:
     - Genome Wide Association Study Workshop
     - Undergraduate Curriculum Hackathon
