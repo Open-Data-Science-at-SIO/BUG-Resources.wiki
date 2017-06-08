@@ -110,7 +110,7 @@ Sangwan N, Xia F, Gilbert JA. Recovering complete and draft population genomes f
 
 - [Binning with phylogenetic associations](https://www.dropbox.com/s/foly3fuik5nzho1/WeekVII_Binning_II_Phylogenetic_associations_v1.html) 
 
-### Week 7, May 17: Binning of assembled sequences II: phylogenetic assignments
+### Week 31, May 17: Check point 2: Research questions, Data Visualization examples
 
 **Slides:** 
 - [Data Visualization](https://www.dropbox.com/s/q55v38m9eva2e0b/Week%20VIII%20Check-in2%20%26%20Data%20Visualization.pdf)
