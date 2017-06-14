@@ -4,7 +4,7 @@
 
 ### Events
 - [[Meeting Schedule and Speakers]]
-- [[UCSD courses]]
+- [[UCSD Bioinformatics courses]]
 - [[Workshops]]
 - [[The BUG project]]
    - Meetup schedule
