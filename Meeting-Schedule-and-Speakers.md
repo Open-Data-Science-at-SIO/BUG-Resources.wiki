@@ -28,7 +28,7 @@ Check back in September for our 2017-18 speaker list!
 
 ###### October 2016      
 
--   Marine Biology Seminar, Friday October 14 **TBD** (Titus Brown, UC Davis)
+-   Marine Biology Seminar, Friday October 14 **Upcoming opportunities and challenges in environmental sequencing data analysis** (Titus Brown, UC Davis)
 
 ###### November 2016      
 
