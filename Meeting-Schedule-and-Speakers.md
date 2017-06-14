@@ -47,26 +47,24 @@ Check back in September for our 2017-18 speaker list!
 -   **Microbial Genomes lightning talks**
  lineup included: Tiago Leal, Sheila Podell, Michelle Schorn, Jesse Trawler!
 
-###### October 2015
--    **Sequencing resources at SIO**: the IGM core facility (Kristen Jepsen, UCSD IGM)
--    **Amazon Web Services**: Cloud computing - a brief high-level overview (Heater Matson- Amazon)
+###### March 2016
+-   **Searching for hybrid inviability across a hybrid genome using Pool-Seq data** (Thiago Lima, SIO-UCSD)
+
+###### February 2016
+-    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland, SIO-UCSD)
+-    **Make My Transcriptome**: an automated pipeline for *de novo* transcriptomics (Tessa Pierce, SIO-UCSD)
+
+###### January 2016 
+-    **Bioinformatic tales and tools** Tristan Carland (UCSD & Illumina)
+-    **Introduction of SIO-BUG GitHub**
+
+###### December 2015 (Canceled)
 
 ###### November 2015 
 -    **Diamond**: Fast and sensitive protein alignment algorithm (Sheila Podell, SIO-UCSD)
 
 -    **jupyter notebook**: digital notebooks for logging work, collaborating, and publishing for reproducibility (Luke Thompson- UCSD)
 
-###### December 2015 (Canceled)
-
-###### January 2016 
--    **Bioinformatic tales and tools** Tristan Carland (UCSD & Illumina)
--    **Introduction of SIO-BUG GitHub**
-
-###### February 2016
--    **Intro to flexible command-line biocomputing**: harness the power of Triton to explore your data (Terry Gaasterland, SIO-UCSD)
--    **Make My Transcriptome**: an automated pipeline for *de novo* transcriptomics (Tessa Pierce, SIO-UCSD)
-
-###### March 2016
--   **Searching for hybrid inviability across a hybrid genome using Pool-Seq data** (Thiago Lima, SIO-UCSD)
-
-
+###### October 2015
+-    **Sequencing resources at SIO**: the IGM core facility (Kristen Jepsen, UCSD IGM)
+-    **Amazon Web Services**: Cloud computing - a brief high-level overview (Heater Matson- Amazon)
