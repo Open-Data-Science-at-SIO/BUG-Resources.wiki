@@ -2,6 +2,7 @@
 
 Email us if you have suggestions, and Check back often for details!
 
+Many members of our community are interested in sharing their knowledge of computational and analysis methods, and would gladly discuss leading a workshop with/for you at UCSD or another institution.  Don't hesitate to ask!
 
 ***
 #### *Upcoming:*
